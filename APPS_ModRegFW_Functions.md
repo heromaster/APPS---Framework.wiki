@@ -14,3 +14,16 @@ Solution 1:
 Solution 2:
 
 ![Name of mod by quest name](https://www.dropbox.com/s/84ggyl87488rddl/Screenshot%202014-10-26%2015.59.51.png?dl=1)
+
+***
+
+Function RegisterMod()
+
+Function RegisterInitQuest()
+
+Function RegisterUninstallQuest()
+
+Function IsModRegistered()
+
+***
+
