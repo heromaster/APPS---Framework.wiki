@@ -45,13 +45,13 @@ Returns False if no name of the mod is delivered(No quest name or ModName proper
 
 **Description:** Registers a quest to initialize your mod in a more safe and controlled way.
 
-**Optional arguments: akInstallQuest**
+**Optional argument: akInstallQuest**
 
 _Default value:_ None
 
 If no argument is passed this function assumes that the quest this script is attached should be used as to initialize your mod.
 
-**Optional arguments: auiSetStage**
+**Optional argument: auiSetStage**
 
 _Default value:_ 0
 
