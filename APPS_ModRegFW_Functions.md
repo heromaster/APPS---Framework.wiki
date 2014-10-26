@@ -8,7 +8,7 @@ In the property window you can set the name of your mod. Leave it empty, if you 
 
 Solution 1:
 
-![Name of mod by quest name](https://www.dropbox.com/s/vxn6r7si2oicozv/Screenshot%202014-10-26%2015.59.39.png?dl=1)
+![Name of mod by quest name](https://www.dropbox.com/s/rtb66cgchyelk30/Screenshot%202014-10-26%2016.07.09.png?dl=1)
 
 
 Solution 2:
