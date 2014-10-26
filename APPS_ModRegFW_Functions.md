@@ -19,7 +19,7 @@ Solution 2:
 
 [Function RegisterMod()](#RegisterMod)
 
-Function RegisterInitQuest()
+[Function RegisterInitQuest()](#RegisterInitQuest)
 
 Function RegisterUninstallQuest()
 
@@ -41,7 +41,7 @@ Returns False if no name of the mod is delivered(No quest name or ModName proper
 
 ***
 
-<a name="RegisterInitQuest"></a>`Bool Function RegisterInstallQuest(Quest akInstallQuest = None, Int auiSetStage = 0)
+<a name="RegisterInitQuest"></a>`Bool Function RegisterInstallQuest(Quest akInstallQuest = None, Int auiSetStage = 0)`
 
 **Description:** Registers a quest to initialize your mod in a more safe and controlled way.
 
