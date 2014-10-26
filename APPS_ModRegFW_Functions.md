@@ -59,4 +59,6 @@ This argument tells the framework which stage the quest should be set to be init
 
 If your init quest has no stages then use -1 to tell the framework that the quest has no stages.
 
-If your init quest has stages then by passing a stage will tell the framework which stage should be started (Usually the stage which is marked as Startup Stage in the Quest Stages tab).
+If your init quest has stages then by passing a stage tells the framework which stage should be started (Usually the stage which is marked as Startup Stage in the Quest Stages tab).
+
+***
