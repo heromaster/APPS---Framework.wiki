@@ -17,7 +17,7 @@ Solution 2:
 
 ***
 
-Function RegisterMod()
+[Function RegisterMod()](#RegisterMod)
 
 Function RegisterInitQuest()
 
@@ -27,3 +27,12 @@ Function IsModRegistered()
 
 ***
 
+<a name="RegisterMod"></a>`Bool Function RegisterMod()`
+Registers a mod to access advanced functions of the framework.												|
+   |If a mod wants to update its token, this function should be called again with a different Quest.			|
+   |------------------------------------------------------------------------------------------------------------|																		|
+   |Return value: Bool																							|
+   |Returns True if the mod is successfully registered, the token is updated or the token is already in the		|
+   |registration list.																							|
+   |Returns False if no name of the mod is delivered(No quest full name or ModName property set)				|
+   |------------------------------------------------------------------------------------------------------------| /;
