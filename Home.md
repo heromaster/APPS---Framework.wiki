@@ -1,1 +1,1 @@
-Welcome to the APPS---Framework wiki!
+[APPS_ModRegFW_Functions](https://github.com/heromaster/APPS---Framework/wiki/APPS_ModRegFW_Functions)
