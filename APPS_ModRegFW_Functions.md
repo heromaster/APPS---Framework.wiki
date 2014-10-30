@@ -41,7 +41,7 @@ Returns False if no mod name is delivered (no quest name or ModName property set
 
 ***
 
-<a name="RegisterInitQuest"></a>`Bool Function RegisterInstallQuest(Quest akInstallQuest = None, Int auiSetStage = 0)`
+<a name="RegisterInitQuest"></a>`Bool Function RegisterInstallQuest(Quest akInstallQuest = None, Int aiSetStage = 0)`
 
 **Description:** Registers a quest to initialize your mod in a more safe and controlled way.
 
@@ -51,13 +51,11 @@ _Default value:_ None
 
 If no argument is passed this function assumes that the quest this script is attached should be used to initialize your mod.
 
-**Optional argument: auiSetStage**
+**Optional argument: aiSetStage**
 
 _Default value:_ 0
 
 This argument tells the framework which stage the quest should be set to, in order to be initialized. If the quest is the same as the script which calls this function, you have to set a stage which is greater than 0.
-
-If your init quest has no stages then use -1 to tell the framework that the quest has no stages.
 
 If your init quest has stages, then supplying a stage tells the framework which stage should be started (Usually the stage which is marked as Startup Stage in the Quest Stages tab).
 
