@@ -59,4 +59,19 @@ This argument tells the framework which stage the quest should be set to, in ord
 
 If your init quest has stages, then supplying a stage tells the framework which stage should be started (Usually the stage which is marked as Startup Stage in the Quest Stages tab).
 
+**Example**
+
+    ScriptName MyMod Extends APPS_ModRegFW_Functions
+    Quest Property MyInitQuest Auto
+
+    Event OnInit()
+        ;Exit the event if the quest is not running (OnInit() will be fired twice if the quest has no 'Run Once' flag)
+        If(!Self.IsRunning)
+            Return
+        EndIf
+
+        RegisterMod()
+        RegisterInitQuest(MyQuest)
+    EndEvent
+
 ***
