@@ -21,7 +21,7 @@ Solution 2:
 
 [Function RegisterInitQuest()](#RegisterInitQuest)
 
-Function RegisterUninstallQuest()
+[Function RegisterUninstallQuest()](#RegisterUninstallQuest)
 
 Function IsModRegistered()
 
@@ -41,7 +41,7 @@ Returns False if no mod name is delivered (no quest name or ModName property set
 
 ***
 
-<a name="RegisterInitQuest"></a>`Bool Function RegisterInstallQuest(Quest akInstallQuest = None, Int aiSetStage = 0)`
+<a name="RegisterInitQuest"></a>`Bool Function RegisterInitQuest(Quest akInstallQuest = None, Int aiSetStage = 0)`
 
 **Description:** Registers a quest to initialize your mod in a more safe and controlled way.
 
@@ -66,12 +66,49 @@ If your init quest has stages, then supplying a stage tells the framework which 
 
     Event OnInit()
         ;Exit the event if the quest is not running (OnInit() will be fired twice if the quest has no 'Run Once' flag)
-        If(!Self.IsRunning)
+        If(!Self.IsRunning())
             Return
         EndIf
 
         RegisterMod()
-        RegisterInitQuest(MyQuest)
+        RegisterInitQuest(MyInitQuest)
+    EndEvent
+
+***
+
+<a name="RegisterUninstallQuest"></a>`Bool Function RegisterUninstallQuest(Quest akUninstallQuest = None, Int aiSetStage = 0)`
+
+**Description:** Registers a quest for uninstalling your mod.
+
+**Optional argument: akUninstallQuest**
+
+_Default value:_ None
+
+If no argument is passed this function assumes that the quest this script is attached should be used to uninstall your mod.
+
+**Optional argument: aiSetStage**
+
+_Default value:_ 0
+
+This argument tells the framework which stage the quest should be set to, in order to start uninstalling. If the quest is the same as the script which calls this function, you have to set a stage which is greater than 0. If your quest also handles the initialization this stage must another stage than used for the initialization.
+
+If your uninstall quest has stages, then supplying a stage tells the framework which stage should be started (Usually the stage which is marked as Startup Stage in the Quest Stages tab).
+
+**Example**
+
+    ScriptName MyMod Extends APPS_ModRegFW_Functions
+    Quest Property MyInitQuest Auto
+    Quest Property MyUninstallQuest Auto
+
+    Event OnInit()
+        ;Exit the event if the quest is not running (OnInit() will be fired twice if the quest has no 'Run Once' flag)
+        If(!Self.IsRunning())
+            Return
+        EndIf
+
+        RegisterMod()
+        RegisterInitQuest(MyInitQuest)
+        RegisterUninstallQuest(MyUninstallQuest)
     EndEvent
 
 ***
