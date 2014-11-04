@@ -129,6 +129,8 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
 
 **Example**
 
+***
+
 <a name="SetInfoHandling"></a>`Function SetInfoHandling(Bool abLogInfos = True, Bool abDisplayInfos = True)`
 
 **Description:**
@@ -142,6 +144,8 @@ _Default value:_ True
 _Default value:_ True
 
 **Example**
+
+***
 
 <a name="SetWarningHandling"></a>`Function SetWarningHandling(Bool abLogWarnings = True, Bool abDisplayWarnings = True)`
 
@@ -158,8 +162,9 @@ _Default value:_ True
 
 **Example**
 
-<a name="SetErrorHandling"></a>`Function SetErrorHandling(Bool abLogErrors = True, Bool abDisplayErrors = True)`
+***
 
+<a name="SetErrorHandling"></a>`Function SetErrorHandling(Bool abLogErrors = True, Bool abDisplayErrors = True)`
 
 **Description:**
 
@@ -173,9 +178,13 @@ _Default value:_ True
 
 **Example**
 
+***
+
 <a name="RegisterForRelationshipModule"></a>`Function RegisterForRelationshipModule()`
 
 
 **Description:**
 
 **Example**
+
+***
