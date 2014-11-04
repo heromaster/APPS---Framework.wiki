@@ -1,0 +1,1 @@
+`IsModRegistered(String asModName)`
