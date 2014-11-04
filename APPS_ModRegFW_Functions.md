@@ -23,6 +23,16 @@ Solution 2:
 
 [Function RegisterUninstallQuest()](#RegisterUninstallQuest)
 
+[Function RegisterForExceptionModule()](#RegisterForExceptionModule)
+
+[Function SetInfoHandling()](#SetInfoHandling)
+
+[Function SetWarningHandling()](#SetWarningHandling)
+
+[Function SetErrorHandling()](#SetErrorHandling)
+
+[Function RegisterForRelationshipModule()](#RegisterForRelationshipModule)
+
 ***
 
 <a name="RegisterMod"></a>`Bool Function RegisterMod()`
@@ -110,3 +120,62 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
     EndEvent
 
 ***
+
+<a name="RegisterForExceptionModule"></a>`Function RegisterForExceptionModule(String asLogName)`
+
+**Description:**
+
+**Argument: asLogName**
+
+**Example**
+
+<a name="SetInfoHandling"></a>`Function SetInfoHandling(Bool abLogInfos = True, Bool abDisplayInfos = True)`
+
+**Description:**
+
+**Optional argument: abLogInfos**
+
+_Default value:_ True
+
+**Optional argument: abDisplayInfos**
+
+_Default value:_ True
+
+**Example**
+
+<a name="SetWarningHandling"></a>`Function SetWarningHandling(Bool abLogWarnings = True, Bool abDisplayWarnings = True)`
+
+
+**Description:**
+
+**Optional argument: abLogWarnings**
+
+_Default value:_ True
+
+**Optional argument: abDisplayWarnings**
+
+_Default value:_ True
+
+**Example**
+
+<a name="SetErrorHandling"></a>`Function SetErrorHandling(Bool abLogErrors = True, Bool abDisplayErrors = True)`
+
+
+**Description:**
+
+**Optional argument: abLogErrors**
+
+_Default value:_ True
+
+**Optional argument: abDisplayErrors**
+
+_Default value:_ True
+
+**Example**
+
+<a name="RegisterForRelationshipModule"></a>`Function RegisterForRelationshipModule()`
+
+
+**Description:**
+
+**Example**
