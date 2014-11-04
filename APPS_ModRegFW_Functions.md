@@ -23,8 +23,6 @@ Solution 2:
 
 [Function RegisterUninstallQuest()](#RegisterUninstallQuest)
 
-Function IsModRegistered()
-
 ***
 
 <a name="RegisterMod"></a>`Bool Function RegisterMod()`
