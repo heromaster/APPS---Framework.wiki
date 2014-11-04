@@ -2,7 +2,7 @@ To access the framework, create a quest and create a new script which subclasses
 
 Example:
 
-`ScriptName MyMod Extends APPS_ModRegFW_Functions`
+`ScriptName MyMod Extends APPS_FW_Registrar`
 
 In the property window you can set the name of your mod. Leave it empty, if you have named your quest already.
 
@@ -69,7 +69,7 @@ If your init quest has stages, then supplying a stage tells the framework which 
 
 **Example**
 
-    ScriptName MyMod Extends APPS_ModRegFW_Functions
+    ScriptName MyMod Extends APPS_FW_Registrar
     Quest Property MyInitQuest Auto
 
     Event OnInit()
@@ -104,7 +104,7 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
 
 **Example**
 
-    ScriptName MyMod Extends APPS_ModRegFW_Functions
+    ScriptName MyMod Extends APPS_FW_Registrar
     Quest Property MyInitQuest Auto
     Quest Property MyUninstallQuest Auto
 
