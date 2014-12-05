@@ -16,6 +16,7 @@ Solution 2:
 ![Name of mod by quest name](https://www.dropbox.com/s/84ggyl87488rddl/Screenshot%202014-10-26%2015.59.51.png?dl=1)
 
 ***
+### Registration functions ###
 
 [Function RegisterMod()](#RegisterMod)
 
@@ -25,15 +26,19 @@ Solution 2:
 
 [Function RegisterForExceptionModule()](#RegisterForExceptionModule)
 
+[Function RegisterForRelationshipModule()](#RegisterForRelationshipModule)
+
+### Exception module functions ###
+
 [Function SetInfoHandling()](#SetInfoHandling)
 
 [Function SetWarningHandling()](#SetWarningHandling)
 
 [Function SetErrorHandling()](#SetErrorHandling)
 
-[Function RegisterForRelationshipModule()](#RegisterForRelationshipModule)
-
 ***
+
+## Function descriptions ##
 
 <a name="RegisterMod"></a>`Bool Function RegisterMod()`
 
@@ -123,9 +128,26 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
 
 <a name="RegisterForExceptionModule"></a>`Function RegisterForExceptionModule(String asLogName)`
 
-**Description:**
+**Description:** Registers your mod with the exception module. Although you can use the exception module without registering to it, it is recommended to do so if you want to provide your informations in your own log file. Without registering, your informations are stored in the APPS_Framework.log file by default.
 
 **Argument: asLogName**
+
+Provide a log name for your mod. The log name may only contain letters, numbers and the underscore '_' special char.
+
+**Example**
+
+    ScriptName MyMod Extends APPS_FW_Registrar
+
+    Event OnInit()
+        RegisterMod()
+        RegisterForExceptionModule("MyMod_Log")
+    EndEvent
+
+***
+
+<a name="RegisterForRelationshipModule"></a>`Function RegisterForRelationshipModule()`
+
+**Description:**
 
 **Example**
 
@@ -175,15 +197,6 @@ _Default value:_ True
 **Optional argument: abDisplayErrors**
 
 _Default value:_ True
-
-**Example**
-
-***
-
-<a name="RegisterForRelationshipModule"></a>`Function RegisterForRelationshipModule()`
-
-
-**Description:**
 
 **Example**
 
