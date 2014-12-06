@@ -12,6 +12,7 @@
 This function notifies the user.
 
 **Argument: asModName**
+
 The name of your mod you registered with the framework.
 
 **Argument: asMessage**
@@ -22,6 +23,15 @@ The message you want to display to the user. The notifications are being logged 
 
 _Default value:_ True
 
+If you just want to log your notifications, set this argument to False.
+
+**Optional argument: abAsNotification**
+
+_Default value:_ True
+
+Your notifications will be displayed in the upper left corner if this argument is set to True else they will be displayed as a MessageBox.
+
+Note: If argument abDisplayOnScreen is set to False this argument will be ignored.
 
 **Example**
 
