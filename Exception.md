@@ -24,7 +24,7 @@ _Default value:_ True
 
 If you do not want to let this message shown to the user you can set this argument to False. The notification will still be logged to file if you have set it up in the SetInfoHandling() function (Or the user has set it up in the MCM menu).
 
-_Note:_ If abDisplayInfos in the SetInfoHandler function is set to False this setting will be ignored.
+_Note:_ If abDisplayInfos in the SetInfoHandling function is set to False this setting will be ignored.
 Your notifications will be displayed in the upper left corner if this argument is set to True else it will be displayed as a MessageBox.
 
 **Optional argument: abAsNotification**
@@ -45,17 +45,37 @@ _Note:_ If argument abDisplayOnScreen is set to False this argument will be igno
 
 <a name="Warn"></a>`Function Warn(String asModName, String asMessage, String asReason = "", Bool abAsNotification = False)`
 
-**Description:**
+**Description:** This function sends warning messages to the user.
 
-**Optional argument: abLogErrors**
+**Argument asModName**
 
-_Default value:_ True
+The name of your mod you registered with the framework.
 
-**Optional argument: abDisplayErrors**
+**Argument asMessage**
 
-_Default value:_ True
+The message you want to display to the user. The notifications are being logged if you have set it up via the [SetWarningHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetWarningHandling) function.
+
+**Optional argument: asReason**
+
+_Default value:_ ""
+
+Optionally you can send a reason to be more specific about the warning you are sending.
+
+**Optional argument: abAsNotification**
+
+_Default value:_ False
+
+If you set this argument to True the warning will be displayed as a notification in the upper left corner of the screen and fade away after a specific amount of time. It is the same behavior as if you would have send a Debug.Notification().
+
+Otherwise the message will be displayed as MessageBox where the user has to click OK to continue the game.
+
+
+_Note:_ If abDisplayWarnings in the SetWarningHandling function is set to False this setting will be ignored.
+Your notifications will be displayed in the upper left corner if this argument is set to True else it will be displayed as a MessageBox.
 
 **Example**
+
+`Exception.Warn("MyMod", "Something went wrong but we can fix that", "Invalid argument submitted")`
 
 ***
 
