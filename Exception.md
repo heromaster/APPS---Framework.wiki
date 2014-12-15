@@ -47,11 +47,11 @@ _Note:_ If argument abDisplayOnScreen is set to False this argument will be igno
 
 **Description:** This function sends warning messages to the user.
 
-**Argument asModName**
+**Argument: asModName**
 
 The name of your mod you registered with the framework.
 
-**Argument asMessage**
+**Argument: asMessage**
 
 The message you want to display to the user. The notifications are being logged if you have set it up via the [SetWarningHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetWarningHandling) function.
 
