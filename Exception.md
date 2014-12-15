@@ -53,7 +53,7 @@ The name of your mod you registered with the framework.
 
 **Argument: asMessage**
 
-The message you want to display to the user. The notifications are being logged if you have set it up via the [SetWarningHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetWarningHandling) function.
+The message you want to display to the user. The warnings are being logged if you have set it up via the [SetWarningHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetWarningHandling) function.
 
 **Optional argument: asReason**
 
@@ -69,7 +69,6 @@ If you set this argument to True the warning will be displayed as a notification
 
 Otherwise the message will be displayed as MessageBox where the user has to click OK to continue the game.
 
-
 _Note:_ If abDisplayWarnings in the SetWarningHandling function is set to False this setting will be ignored.
 Your notifications will be displayed in the upper left corner if this argument is set to True else it will be displayed as a MessageBox.
 
@@ -81,16 +80,21 @@ Your notifications will be displayed in the upper left corner if this argument i
 
 <a name="Throw"></a>`Function Throw(String asModName, String asMessage, String asReason)`
 
-**Description:**
+**Description:** This function sends error messages to the user.
 
-**Optional argument: abLogErrors**
+**Argument: asModName**
 
-_Default value:_ True
+The name of your mod you registered with the framework.
 
-**Optional argument: abDisplayErrors**
+**Argument: asMessage**
 
-_Default value:_ True
+The message you want to display to the user. The errors are being logged if you have set it up via the [SetErrorHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetErrorHandling) function.
+
+**Argument: asReason**
+
+The reason what caused the error.
 
 **Example**
 
+`Exception.Throw("MyMod", "Something went terrible wrong!", "Invalid argument submitted")`
 ***
