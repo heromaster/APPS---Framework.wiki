@@ -164,47 +164,89 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 **Description:** Sets how information should be provided through the framework. This is the setup for the [Notify()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Notify) function in the Exception script.
 
+_Note:_ Those settings can be changed by the user in the MCM menu.
+
 **Optional argument: abLogInfos**
 
 _Default value:_ True
+
+Set this argument to False if you do not want to log your informations to file.
 
 **Optional argument: abDisplayInfos**
 
 _Default value:_ True
 
+Set this argument to False if you do not want to display informations to the screen.
+
 **Example**
+
+    ScriptName MyMode Extends APPS_FW_Registrar
+
+    Event OnInit()
+        RegisterMod()
+        RegisterForExceptionModule()
+        SetInfoHandling(True, False)
+    EndEvent
 
 ***
 
 <a name="SetWarningHandling"></a>`Function SetWarningHandling(Bool abLogWarnings = True, Bool abDisplayWarnings = True)`
 
 
-**Description:**
+**Description:** Sets how information should be provided through the framework. This is the setup for the [Warn()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Warn) function in the Exception script.
+
+_Note:_ Those settings can be changed by the user in the MCM menu.
 
 **Optional argument: abLogWarnings**
 
 _Default value:_ True
 
+Set this argument to False if you do not want to log your warnings to file.
+
 **Optional argument: abDisplayWarnings**
 
 _Default value:_ True
 
+Set this argument to False if you do not want to display warnings to the screen.
+
 **Example**
+
+    ScriptName MyMode Extends APPS_FW_Registrar
+
+    Event OnInit()
+        RegisterMod()
+        RegisterForExceptionModule()
+        SetWarningHandling(True, False)
+    EndEvent
 
 ***
 
 <a name="SetErrorHandling"></a>`Function SetErrorHandling(Bool abLogErrors = True, Bool abDisplayErrors = True)`
 
-**Description:**
+**Description:** Sets how information should be provided through the framework. This is the setup for the [Throw()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Throw) function in the Exception script.
+
+_Note:_ Those settings can be changed by the user in the MCM menu.
 
 **Optional argument: abLogErrors**
 
 _Default value:_ True
 
+Set this argument to False if you do not want to log your errors to file.
+
 **Optional argument: abDisplayErrors**
 
 _Default value:_ True
 
+Set this argument to False if you do not want to display warnings to the screen.
+
 **Example**
+
+    ScriptName MyMode Extends APPS_FW_Registrar
+
+    Event OnInit()
+        RegisterMod()
+        RegisterForExceptionModule()
+        SetErrorHandling(True, False)
+    EndEvent
 
 ***
