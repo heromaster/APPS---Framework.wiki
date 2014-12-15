@@ -162,7 +162,7 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 <a name="SetInfoHandling"></a>`Function SetInfoHandling(Bool abLogInfos = True, Bool abDisplayInfos = True)`
 
-**Description:**
+**Description:** Sets how information should be provided through the framework. This is the setup for the [Notify()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Notify) function in the Exception script.
 
 **Optional argument: abLogInfos**
 
