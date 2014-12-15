@@ -147,9 +147,16 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 <a name="RegisterForRelationshipModule"></a>`Function RegisterForRelationshipModule()`
 
-**Description:**
+**Description:** Registers your mod with the relationship part of the module. You can use the relationship module without registering to the framework. If you want to access the more advanced features of the relationship module you have to be registered.
 
 **Example**
+
+    ScriptName MyMod Extends APPS_FW_Registrar
+
+    Event OnInit()
+        RegisterMod()
+        RegisterForRelationshipModule()
+    EndEvent
 
 ***
 
