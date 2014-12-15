@@ -39,7 +39,8 @@ _Note:_ If argument abDisplayOnScreen is set to False this argument will be igno
 
 **Example**
 
-     Exception.Notify("YourMod", "The answer is 42, ser!", False)
+`Exception.Notify("YourMod", "Ser, the answer is 42!", False)`
+
 ***
 
 <a name="Warn"></a>`Function Warn(String asModName, String asMessage, String asReason = "", Bool abAsNotification = False)`
