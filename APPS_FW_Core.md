@@ -2,11 +2,14 @@
 
 **Description:** Here you can check if a specific mod is registered with the framework. This function is available in every submodule of the framework.
 
-**Argument: asModName
+**Argument: asModName**
+
+The name of the mod you are looking for.
+
 **Return value:** Bool
 
-Returns True if the mod is successfully registered, the token is updated or the token is already in the registration list.
+Returns True if the mod has been found.
 
-Returns False if no mod name is delivered (no quest name or ModName property set).
+Returns False if the mod has not been found.
 
 ***
