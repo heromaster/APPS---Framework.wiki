@@ -44,6 +44,16 @@
 
 <a name="GetGlobalSyncMode"></a> `Int Function GetGlobalSyncMode()`
 
+**Description:** Returns the global sync mode, i.e. the sync mode for actors that have not have custom sync modes.
+
+**Return value:** Int
+
+Returns an integer corresponding to the global sync mode, as follows:
+		0 - disabled
+		1 - from vanilla to rs
+		2 - from rs to vanilla
+		3 - both ways
+
 ***
 
 <a name="GetGlobalSyncModeChanges"></a> `Int Function GetGlobalSyncModeChanges()`
