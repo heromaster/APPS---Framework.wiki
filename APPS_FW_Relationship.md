@@ -42,7 +42,9 @@
 
 ## Function descriptions ##
 
-<a name="GetGlobalSyncMode"></a> `Int Function GetGlobalSyncMode()`
+<a name="GetGlobalSyncMode"></a> #### GetGlobalSyncMode() ####
+
+`Int Function GetGlobalSyncMode()`
 
 **Description:** Returns the global sync mode, i.e. the sync mode for actors that have not have custom sync modes.
 
