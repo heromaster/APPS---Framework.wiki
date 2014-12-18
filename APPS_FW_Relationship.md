@@ -69,6 +69,16 @@ Returns the number of changes that have been stored for the global sync mode.
 
 <a name="GetGlobalSyncModePos"></a> `Int Function GetGlobalSyncModePos(Quest akToken)`
 
+**Description:** Returns the position of the mod in the priority ladder, i.e. the priority of the mod. akToken is the quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument: akToken**
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Return value:** Int
+
+Returns an integer number corresponding to the priority of the mod. Higher number means higher priority.
+
 ***
 
 <a name="SetGlobalSyncMode"></a> `Bool Function SetGlobalSyncMode(Quest akToken, Int aiSyncMode)`
