@@ -1,4 +1,10 @@
-Int Function GetGlobalSyncMode()
+### Relationship framework functions ###
+
+[GetGlobalSyncMode()](#GetGlobalSyncMode)
+
+***
+
+<a name="GetGlobalSyncMode"></a> `Int Function GetGlobalSyncMode()`
 
 Int Function GetGlobalSyncModeChanges()
 
