@@ -42,7 +42,7 @@
 
 ## Function descriptions ##
 
-<a name="GetGlobalSyncMode"></a> #### GetGlobalSyncMode() ####
+#### <a name="GetGlobalSyncMode"></a> GetGlobalSyncMode() ####
 
 `Int Function GetGlobalSyncMode()`
 
