@@ -63,7 +63,7 @@ Returns the global sync mode, i.e. the sync mode for actors that do not have cus
 
 `Int Function GetGlobalSyncModeChanges()`
 
-**Description:** Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
+Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
 
 **Return value:** Int
 
