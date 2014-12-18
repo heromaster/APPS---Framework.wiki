@@ -2,42 +2,116 @@
 
 [GetGlobalSyncMode()](#GetGlobalSyncMode)
 
+[GetGlobalSyncModeChanges()](#GetGlobalSyncModeChanges)
+
+[GetGlobalSyncModePos()](#GetGlobalSyncModePos)
+
+[SetGlobalSyncMode()](#SetGlobalSyncMode)
+
+[RemoveGlobalSyncMode()](#RemoveGlobalSyncMode)
+
+[GetSyncMode()](#GetSyncMode)
+
+[GetSyncModeChanges()](#GetSyncModeChanges)
+
+[GetSyncModePos()](#GetSyncModePos)
+
+[SetSyncMode()](#SetSyncMode)
+
+[RemoveSyncMode()](#RemoveSyncMode)
+
+[GetGlobalRelationshipMulti()](#GetGlobalRelationshipMulti)
+
+[SetGlobalRelationshipMulti()](#SetGlobalRelationshipMulti)
+
+[GetRelationshipMulti()](#GetRelationshipMulti)
+
+[SetRelationshipMulti()](#SetRelationshipMulti)
+
+[GetRelationshipPoints()](#GetRelationshipPoints)
+
+[ModRelationshipPoints()](#ModRelationshipPoints)
+
+[SetRelationshipPoints()](#SetRelationshipPoints)
+
+[GetRPForNextRank()](#GetRPForNextRank)
+
+[GetRPForPreviousRank()](#GetRPForPreviousRank)
+
 ***
+
+## Function descriptions ##
 
 <a name="GetGlobalSyncMode"></a> `Int Function GetGlobalSyncMode()`
 
-Int Function GetGlobalSyncModeChanges()
+***
 
-Int Function GetGlobalSyncModePos(Quest akToken)
+<a name="GetGlobalSyncModeChanges"></a> `Int Function GetGlobalSyncModeChanges()`
 
-Bool Function SetGlobalSyncMode(Quest akToken, Int aiSyncMode)
+***
 
-Bool Function RemoveGlobalSyncMode(Quest akToken)
+<a name="GetGlobalSyncModePos"></a> `Int Function GetGlobalSyncModePos(Quest akToken)`
 
-Int Function GetSyncMode(Actor akNPC, Bool abGetGlobalIfNotFound = True)
+***
 
-Int Function GetSyncModeChanges(Actor akNPC)
+<a name="SetGlobalSyncMode"></a> `Bool Function SetGlobalSyncMode(Quest akToken, Int aiSyncMode)`
 
-Int Function GetSyncModePos(Quest akToken, Actor akNPC)
+***
 
-Bool Function SetSyncMode(Quest akToken, Actor akNPC, Int aiSyncMode = 1)
+<a name="RemoveGlobalSyncMode"></a> `Bool Function RemoveGlobalSyncMode(Quest akToken)`
 
-Bool Function RemoveSyncMode(Quest akToken)
+***
 
-Float Function GetGlobalRelationshipMulti(Int auiFromRelationshipRank, Int auiToRelationshipRank)
+<a name="GetSyncMode"></a> `Int Function GetSyncMode(Actor akNPC, Bool abGetGlobalIfNotFound = True)`
 
-Bool Function SetGlobalRelationshipMulti(Quest akToken, Int auiFromRelationshipRank, Int auiToRelationshipRank, Float aiMultiplier)
+***
 
-Float Function GetRelationshipMulti(Actor akNPC, Int auiFromRelationshipRank, Int auiToRelationshipRank, Bool abIsGetGlobalIfNotFound = True)
+<a name="GetSyncModeChanges"></a> `Int Function GetSyncModeChanges(Actor akNPC)`
 
-Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int auiFromRelationshipRank, Int auiToRelationshipRank, Float aiMultiplier)
+***
 
-Float Function GetRelationshipPoints(Actor akNPC)
+<a name="GetSyncModePos"></a> `Int Function GetSyncModePos(Quest akToken, Actor akNPC)`
 
-Float Function ModRelationshipPoints(Actor akNPC, Float auiRelationshipPoints, Bool abIsSurplusCarryingOver = True)
+***
 
-Bool Function SetRelationshipPoints(Actor akNPC, Float auiRelationshipPoints)
+<a name="SetSyncMode"></a> `Bool Function SetSyncMode(Quest akToken, Actor akNPC, Int aiSyncMode = 1)`
 
-Float Function GetRPForNextRank(Actor akNPC)
+***
 
-Float Function GetRPForPreviousRank(Actor akNPC)
+<a name="RemoveSyncMode"></a> `Bool Function RemoveSyncMode(Quest akToken)`
+
+***
+
+<a name="GetGlobalRelationshipMulti"></a> `Float Function GetGlobalRelationshipMulti(Int auiFromRelationshipRank, Int auiToRelationshipRank)`
+
+***
+
+<a name="SetGlobalRelationshipMulti"></a> `Bool Function SetGlobalRelationshipMulti(Quest akToken, Int auiFromRelationshipRank, Int auiToRelationshipRank, Float aiMultiplier)`
+
+***
+
+<a name="GetRelationshipMulti"></a> `Float Function GetRelationshipMulti(Actor akNPC, Int auiFromRelationshipRank, Int auiToRelationshipRank, Bool abIsGetGlobalIfNotFound = True)`
+
+***
+
+<a name="SetRelationshipMulti"></a> `Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int auiFromRelationshipRank, Int auiToRelationshipRank, Float aiMultiplier)`
+
+***
+
+<a name="GetRelationshipPoints"></a> `Float Function GetRelationshipPoints(Actor akNPC)`
+
+***
+
+<a name="ModRelationshipPoints"></a> `Float Function ModRelationshipPoints(Actor akNPC, Float auiRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
+
+***
+
+<a name="SetRelationshipPoints"></a> `Bool Function SetRelationshipPoints(Actor akNPC, Float auiRelationshipPoints)`
+
+***
+
+<a name="GetRPForNextRank"></a> `Float Function GetRPForNextRank(Actor akNPC)`
+
+***
+
+<a name="GetRPForPreviousRank"></a> `Float Function GetRPForPreviousRank(Actor akNPC)`
