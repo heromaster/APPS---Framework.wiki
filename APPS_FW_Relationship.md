@@ -59,6 +59,12 @@ Returns an integer corresponding to the global sync mode, as follows:
 
 <a name="GetGlobalSyncModeChanges"></a> `Int Function GetGlobalSyncModeChanges()`
 
+**Description:** Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
+
+**Return value:** Int
+
+Returns the number of changes that have been stored for the global sync mode.
+
 ***
 
 <a name="GetGlobalSyncModePos"></a> `Int Function GetGlobalSyncModePos(Quest akToken)`
