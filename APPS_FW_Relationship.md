@@ -48,9 +48,9 @@
 
 Returns the global sync mode, i.e. the sync mode for actors that do not have custom sync modes.
 
-**Return value:** Int
+**Return value:** `Int`
 
-> Returns an integer corresponding to the global sync mode, as follows:
+Returns an integer corresponding to the global sync mode, as follows:
 
 		0 - disabled
 		1 - from vanilla to rs
@@ -66,19 +66,22 @@ Returns the global sync mode, i.e. the sync mode for actors that do not have cus
 Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
 
 **Return value:** `Int` 
->The number of changes that have been stored for the global sync mode.
+
+The number of changes that have been stored for the global sync mode.
 
 ***
 
-<a name="GetGlobalSyncModePos"></a> `Int Function GetGlobalSyncModePos(Quest akToken)`
+#### <a name="GetGlobalSyncModePos"></a> GetGlobalSyncModePos() ####
 
-**Description:** Returns the position of the mod in the priority ladder, i.e. the priority of the mod. akToken is the quest object that registered with the relationship module using RegisterForRelationshipModule().
+`Int Function GetGlobalSyncModePos(Quest akToken)`
 
-**Argument: akToken**
+Returns the position of the mod in the priority ladder, i.e. the priority of the mod. akToken is the quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument: `akToken`**
 
 The quest object that registered with the relationship module using RegisterForRelationshipModule().
 
-**Return value:** Int
+**Return value:** `Int`
 
 Returns an integer number corresponding to the priority of the mod. Higher number means higher priority.
 
