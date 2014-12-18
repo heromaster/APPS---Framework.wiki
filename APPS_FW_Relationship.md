@@ -49,6 +49,7 @@
 **Return value:** Int
 
 Returns an integer corresponding to the global sync mode, as follows:
+
 		0 - disabled
 		1 - from vanilla to rs
 		2 - from rs to vanilla
