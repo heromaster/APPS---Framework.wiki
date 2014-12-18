@@ -46,11 +46,11 @@
 
 `Int Function GetGlobalSyncMode()`
 
-**Description:** Returns the global sync mode, i.e. the sync mode for actors that have not have custom sync modes.
+Returns the global sync mode, i.e. the sync mode for actors that do not have custom sync modes.
 
 **Return value:** Int
 
-Returns an integer corresponding to the global sync mode, as follows:
+> Returns an integer corresponding to the global sync mode, as follows:
 
 		0 - disabled
 		1 - from vanilla to rs
@@ -59,7 +59,9 @@ Returns an integer corresponding to the global sync mode, as follows:
 
 ***
 
-<a name="GetGlobalSyncModeChanges"></a> `Int Function GetGlobalSyncModeChanges()`
+#### <a name="GetGlobalSyncModeChanges"></a> GetGlobalSyncModeChanges() ####
+
+`Int Function GetGlobalSyncModeChanges()`
 
 **Description:** Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
 
