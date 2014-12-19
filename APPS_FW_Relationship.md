@@ -275,9 +275,9 @@ A float number equal to the value of the multiplier.
 
 #### <a name="SetGlobalRelationshipMulti"></a> SetGlobalRelationshipMulti() ####
 
-`Bool Function SetGlobalRelationshipMulti(Quest akToken, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float aiMultiplier)`
+`Bool Function SetGlobalRelationshipMulti(Quest akToken, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float auiMultiplier)`
 
-Attempts to set the global relationship multiplier for affecting progress from stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`. If the mod has highest priority, it will be set as requested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
+Attempts to set the global relationship multiplier affecting progress from stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`. If the mod has highest priority, it will be set as requested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
 
 **Argument:** `akToken`
 
@@ -291,7 +291,7 @@ An integer representing the "from" stage we are interested in. For example, if w
 
 An integer representing the "to" stage we are interested in. For example, if we want to set the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 2.
 
-**Argument:** `aiMultiplier`
+**Argument:** `auiMultiplier`
 
 A float number equal to the value that we wish to assign to the global multiplier in question.
 
@@ -305,13 +305,69 @@ False if there was an error, e.g. an invalid argument was passed or the mod wasn
 
 #### <a name="GetRelationshipMulti"></a> GetRelationshipMulti() ####
 
-`Float Function GetRelationshipMulti(Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Bool abIsGetGlobalIfNotFound = True)`
+`Float Function GetRelationshipMulti(Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Bool abGetGlobalIfNotFound = True)`
+
+Returns the special relationship multiplier affecting `akNPC`'s progress from stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`.
+
+**Argument:** `akNPC`
+
+The actor whose relationship multipliers we are interested in.
+
+**Argument:** `aiFromRelationshipRank`
+
+An integer representing the "from" stage we are interested in. For example, if we want to get the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 1.
+
+**Argument:** `aiToRelationshipRank`
+
+An integer representing the "to" stage we are interested in. For example, if we want to get the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 2.
+
+**Optional Argument:** `abGetGlobalIfNotFound`
+
+_Default value:_ True
+
+If `akNPC` has no special multipliers set, leaving `abGetGlobalIfNotFound` to True will make the function return the global multiplier, since `akNPC` will in fact use the global multiplier in this case.
+
+Conversely, if `abGetGlobalIfNotFound` is changed to False, the function will return -1.
+
+**Return value:** `Float`
+
+If successfull, will return a float number equal to the value of the multiplier.
+
+If unsuccessful, will return -1.
 
 ***
 
 #### <a name="SetRelationshipMulti"></a> SetRelationshipMulti() ####
 
-`Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float aiMultiplier)`
+`Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float auiMultiplier)`
+
+Attempts to set the relationship multiplier affecting `akNPC`'s progress from stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`. If the mod has highest priority, it will be set as requested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose relationship multiplier we want to set.
+
+**Argument:** `aiFromRelationshipRank`
+
+An integer representing the "from" stage we are interested in. For example, if we want to set the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 1.
+
+**Argument:** `aiToRelationshipRank`
+
+An integer representing the "to" stage we are interested in. For example, if we want to set the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 2.
+
+**Argument:** `auiMultiplier`
+
+A float number equal to the value that we wish to assign to the multiplier in question.
+
+**Return value:** `Bool`
+
+True if the actor's multiplier has been changed to the value requested or (if the mod has not highest priority) the request has been registered successfully.
+
+False if there was an error, e.g. an invalid argument was passed or the mod wasn't registered with the relationship framework.
 
 ***
 
@@ -319,11 +375,45 @@ False if there was an error, e.g. an invalid argument was passed or the mod wasn
 
 `Float Function GetRelationshipPoints(Actor akNPC)`
 
+Returns `akNPC`'s RP (short for Relationship Points). These points register the actors progression in the relationship ladder. More points means better relationship.
+
+**Argument:** `akNPC`
+
+The actor whose RP we want to know.
+
+**Return value:** `Float`
+
+If successfull, will return a float number equal to the actor's RP.
+
+If unsuccessful, will return -500.0.
+
 ***
 
 #### <a name="ModRelationshipPoints"></a> ModRelationshipPoints() ####
 
 `Float Function ModRelationshipPoints(Actor akNPC, Float aiRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
+
+Modifies `akNPC`'s RP (short for relationship points) by a `aiRelationshipPoints` amount.
+
+**Argument:** `akNPC`
+
+The actor whose RP we want to modify.
+
+**Argument:** `aiRelationshipPoints`
+
+The amount of RP we want to add or remove. Positive float numbers will increase the actor's RP, negative numbers will reduce it.
+
+**Argument:** `abIsSurplusCarryingOver`
+
+_Default value:_ True
+
+In case the amount of RP added to an actor makes him cross over to the next stage of the relationship, `abIsSurplusCarryingOver` decides what should be done with the rest of the RP given to it. If left to True, the rest of the RP will still be added to the actor, thus progressing it further into the new relationship stage. If changed to False, the actor will take as much RP as needed to cross to over to the next stage over only. The rest of the RP will be lost.
+
+**Return value:** `Float`
+
+If successfull, will return the new RP of the actor `akNPC`.
+
+If unsuccessful, will return 0.0
 
 ***
 
@@ -331,14 +421,50 @@ False if there was an error, e.g. an invalid argument was passed or the mod wasn
 
 `Bool Function SetRelationshipPoints(Actor akNPC, Float aiRelationshipPoints)`
 
+Sets `akNPC`'s RP (short for relationship points) to the value given by `aiRelationshipPoints`.
+
+**Argument:** `akNPC`
+
+The actor whose RP we want to set.
+
+**Argument:** `aiRelationshipPoints`
+
+The amount of RP we want to set the RP to. It can be positive or negative.
+
+**Return value:** `Bool``
+
+True if the RP was set successfully.
+
+False if there was an error, e.g. invalid arguments for `akNPC` or `aiRelationshipPoints` passed
+
 ***
 
 #### <a name="GetRPForNextRank"></a> GetRPForNextRank() ####
 
 `Float Function GetRPForNextRank(Actor akNPC)`
 
+Returns the RP (short for Relationship Points) that the actor `akNPC` needs to reach the next relationship rank, i.e. to reach stage 2 if the actor is at stage 1.
+
+**Argument:** `akNPC`
+
+The actor whose RP we are interested in.
+
+**Return value:** `Float`
+
+A float number equal to the amount of RP required to reach the next rank.
+
 ***
 
 #### <a name="GetRPForPreviousRank"></a> GetRPForPreviousRank() ####
 
 `Float Function GetRPForPreviousRank(Actor akNPC)`
+
+Returns the RP (short for Relationship Points) that the actor `akNPC` needs to reach the previous relationship rank, i.e. to reach stage 1 if the actor is at stage 2.
+
+**Argument:** `akNPC`
+
+The actor whose RP we are interested in.
+
+**Return value:** `Float`
+
+A float number equal to the amount of RP required to reach the previous rank.
