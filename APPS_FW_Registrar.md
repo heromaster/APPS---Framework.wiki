@@ -44,15 +44,15 @@ Solution 2:
 
 `Bool Function RegisterMod()`
 
-**Description:** Registers a mod to access advanced functions of the framework. The token is the quest form where this script is attached to. If you want to update the token, this function should be called again with a different Quest.
+Registers a mod to access advanced functions of the framework. The token is the quest form where this script is attached to. If you want to update the token, this function should be called again with a different Quest.
 
 If the token is not valid anymore, your mod will be wiped from the framework and will not be able to access the functions of the framework anymore.
 
-**Return value:** Bool
+**Return value:** `Bool`
 
-Returns True if the mod is successfully registered, the token is updated or the token is already in the registration list.
+True if the mod is successfully registered, the token is updated or the token is already in the registration list.
 
-Returns False if no mod name is delivered (no quest name or ModName property set).
+False if no mod name is delivered (no quest name or ModName property set).
 
 ***
 
@@ -60,15 +60,15 @@ Returns False if no mod name is delivered (no quest name or ModName property set
 
 `Bool Function RegisterInitQuest(Quest akInstallQuest = None, Int aiSetStage = 0)`
 
-**Description:** Registers a quest to initialize your mod in a more safe and controlled way.
+Registers a quest to initialize your mod in a more safe and controlled way.
 
-**Optional argument: akInstallQuest**
+**Optional argument:** `akInstallQuest`
 
 _Default value:_ None
 
 If no argument is passed this function assumes that the quest this script is attached should be used to initialize your mod.
 
-**Optional argument: aiSetStage**
+**Optional argument:** `aiSetStage`
 
 _Default value:_ 0
 
@@ -97,15 +97,15 @@ If your init quest has stages, then supplying a stage tells the framework which 
 
 `Bool Function RegisterUninstallQuest(Quest akUninstallQuest = None, Int aiSetStage = 0)`
 
-**Description:** Registers a quest for uninstalling your mod.
+Registers a quest for uninstalling your mod.
 
-**Optional argument: akUninstallQuest**
+**Optional argument:** `akUninstallQuest`
 
 _Default value:_ None
 
 If no argument is passed this function assumes that the quest this script is attached should be used to uninstall your mod.
 
-**Optional argument: aiSetStage**
+**Optional argument:** `aiSetStage`
 
 _Default value:_ 0
 
@@ -136,9 +136,9 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
 
 `Function RegisterForExceptionModule(String asLogName)`
 
-**Description:** Registers your mod with the exception module. Although you can use the exception module without registering to it, it is recommended to do so if you want to provide your informations in your own log file. Without registering, your informations are stored in the APPS_Framework.log file by default.
+Registers your mod with the exception module. Although you can use the exception module without registering to it, it is recommended to do so if you want to provide your informations in your own log file. Without registering, your informations are stored in the APPS_Framework.log file by default.
 
-**Argument: asLogName**
+**Argument:** `asLogName`
 
 Provide a log name for your mod. The log name may only contain letters, numbers and the underscore '_' special char.
 
@@ -157,7 +157,7 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 `Function RegisterForRelationshipModule()`
 
-**Description:** Registers your mod with the relationship part of the module. You can use the relationship module without registering to the framework. If you want to access the more advanced features of the relationship module you have to be registered.
+Registers your mod with the relationship part of the module. You can use the relationship module without registering to the framework. If you want to access the more advanced features of the relationship module you have to be registered.
 
 **Example**
 
@@ -172,17 +172,17 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 <a name="SetInfoHandling"></a>`Function SetInfoHandling(Bool abLogInfos = True, Bool abDisplayInfos = True)`
 
-**Description:** Sets how information should be provided through the framework. This is the setup for the [Notify()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Notify) function in the Exception script.
+Sets how information should be provided through the framework. This is the setup for the [Notify()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Notify) function in the Exception script.
 
 _Note:_ Those settings can be changed by the user in the MCM menu.
 
-**Optional argument: abLogInfos**
+**Optional argument:** `abLogInfos`
 
 _Default value:_ True
 
 Set this argument to False if you do not want to log your informations to file.
 
-**Optional argument: abDisplayInfos**
+**Optional argument:** `abDisplayInfos`
 
 _Default value:_ True
 
@@ -204,18 +204,17 @@ Set this argument to False if you do not want to display informations to the scr
 
 `Function SetWarningHandling(Bool abLogWarnings = True, Bool abDisplayWarnings = True)`
 
-
-**Description:** Sets how information should be provided through the framework. This is the setup for the [Warn()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Warn) function in the Exception script.
+Sets how information should be provided through the framework. This is the setup for the [Warn()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Warn) function in the Exception script.
 
 _Note:_ Those settings can be changed by the user in the MCM menu.
 
-**Optional argument: abLogWarnings**
+**Optional argument:** `abLogWarnings`
 
 _Default value:_ True
 
 Set this argument to False if you do not want to log your warnings to file.
 
-**Optional argument: abDisplayWarnings**
+**Optional argument:** `abDisplayWarnings`
 
 _Default value:_ True
 
@@ -235,17 +234,17 @@ Set this argument to False if you do not want to display warnings to the screen.
 
 <a name="SetErrorHandling"></a>`Function SetErrorHandling(Bool abLogErrors = True, Bool abDisplayErrors = True)`
 
-**Description:** Sets how information should be provided through the framework. This is the setup for the [Throw()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Throw) function in the Exception script.
+Sets how information should be provided through the framework. This is the setup for the [Throw()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Throw) function in the Exception script.
 
 _Note:_ Those settings can be changed by the user in the MCM menu.
 
-**Optional argument: abLogErrors**
+**Optional argument:** `abLogErrors`
 
 _Default value:_ True
 
 Set this argument to False if you do not want to log your errors to file.
 
-**Optional argument: abDisplayErrors**
+**Optional argument:** `abDisplayErrors`
 
 _Default value:_ True
 
