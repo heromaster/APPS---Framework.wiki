@@ -77,7 +77,7 @@ The number of changes that have been stored for the global sync mode.
 
 Returns the mod's priority in setting the global sync mode. Normally, only the top-priority mod is allowed to modify the global sync mode.
 
-**Argument: `akToken`**
+**Argument:** `akToken`
 
 The quest object that registered with the relationship module using RegisterForRelationshipModule().
 
@@ -91,7 +91,7 @@ An integer number corresponding to the priority of the mod. Higher number means 
 
 `Bool Function SetGlobalSyncMode(Quest akToken, Int aiSyncMode)`
 
-Attempts to set the global sync mode to the value defined by `aiSyncMode`. If the mod has highest priority, it will be set as reqested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
+Attempts to set the global sync mode to the value defined by `aiSyncMode`. If the mod has highest priority, it will be set as requested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
 
 **Argument:** `akToken`
 
@@ -108,9 +108,9 @@ An integer number corresponding to the sync mode that the mod wants to set, as f
 		
 **Return value:** `Bool`
 
-True if the global sync mode has been changed to the value reqested or (if the mod has not highest priority) the request has been registered successfully.
+True if the global sync mode has been changed to the value requested or (if the mod has not highest priority) the request has been registered successfully.
 
-False if there was an error, e.g. an invalid sync mode was reqested or the mod wasn't registered with the relationship framework.
+False if there was an error, e.g. an invalid sync mode was requested or the mod wasn't registered with the relationship framework.
 
 ***
 
@@ -119,6 +119,10 @@ False if there was an error, e.g. an invalid sync mode was reqested or the mod w
 `Bool Function RemoveGlobalSyncMode(Quest akToken)`
 
 Removes the mod's request to change the global sync mode. This function will also remove the mod from the priority list for global sync mode. If the mod had highest priority, then the sync mode will be set to the value set by the new highest priority mod.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
 
 **Return value:** `Bool`
 
@@ -178,17 +182,74 @@ The number of changes that have been stored for `akNPC`'s sync mode.
 
 `Int Function GetSyncModePriority(Quest akToken, Actor akNPC)`
 
+Returns the mod's priority in setting `akNPC`'s sync mode. Normally, only the top-priority mod is allowed to modify the actor's sync mode.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose sync mode we want to know the priority for.
+
+**Return value:** `Int`
+
+An integer number corresponding to the priority of the mod. Higher number means higher priority.
+
 ***
 
 #### <a name="SetSyncMode"></a> SetSyncMode() ####
 
 `Bool Function SetSyncMode(Quest akToken, Actor akNPC, Int aiSyncMode = 1)`
 
+Attempts to set `akNPC`'s sync mode to the value defined by `aiSyncMode`. If the mod has highest priority, it will be set as requested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose sync mode we are attempting to set.
+
+**Optional Argument:** `aiSyncMode`
+
+_Default value:_ 1
+
+An integer number corresponding to the sync mode that the mod wants to set, as follows:
+
+		0 - disabled
+		1 - from vanilla to rs
+		2 - from rs to vanilla
+		3 - both ways
+		
+**Return value:** `Bool`
+
+True if the actor's sync mode has been changed to the value requested or (if the mod has not highest priority) the request has been registered successfully.
+
+False if there was an error, e.g. an invalid sync mode was requested or the mod wasn't registered with the relationship framework.
+
 ***
 
 #### <a name="RemoveSyncMode"></a> RemoveSyncMode() ####
 
-`Bool Function RemoveSyncMode(Quest akToken)`
+`Bool Function RemoveSyncMode(Quest akToken, Actor akNPC)`
+
+Removes the mod's request to change `akNPC`'s sync mode. This function will also remove the mod from the priority list for this actor's sync mode. If the mod had highest priority, then the sync mode will be set to the value set by the new highest priority mod.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose sync mode we are attempting to remove our change request for.
+
+**Return value:** `Bool`
+
+True if the mod's changes to the actor's sync mode were successfully removed.
+
+False if the removal was unsuccessful, e.g. the mod wasn't registered with the relationship framework or the mod hadn't requested any changes in the first place.
 
 ***
 
