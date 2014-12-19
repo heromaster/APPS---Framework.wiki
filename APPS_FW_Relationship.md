@@ -255,25 +255,63 @@ False if the removal was unsuccessful, e.g. the mod wasn't registered with the r
 
 #### <a name="GetGlobalRelationshipMulti"></a> GetGlobalRelationshipMulti() ####
 
-`Float Function GetGlobalRelationshipMulti(Int auiFromRelationshipRank, Int auiToRelationshipRank)`
+`Float Function GetGlobalRelationshipMulti(Int aiFromRelationshipRank, Int aiToRelationshipRank)`
+
+Returns the global relationship multiplier affecting progress from stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`.
+
+**Argument:** `aiFromRelationshipRank`
+
+An integer representing the "from" stage we are interested in. For example, if we want to get the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 1.
+
+**Argument:** `aiToRelationshipRank`
+
+An integer representing the "to" stage we are interested in. For example, if we want to get the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 2.
+
+**Return value:** `Float`
+
+A float number equal to the value of the multiplier.
 
 ***
 
 #### <a name="SetGlobalRelationshipMulti"></a> SetGlobalRelationshipMulti() ####
 
-`Bool Function SetGlobalRelationshipMulti(Quest akToken, Int auiFromRelationshipRank, Int auiToRelationshipRank, Float aiMultiplier)`
+`Bool Function SetGlobalRelationshipMulti(Quest akToken, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float aiMultiplier)`
+
+Attempts to set the global relationship multiplier for affecting progress from stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`. If the mod has highest priority, it will be set as requested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `aiFromRelationshipRank`
+
+An integer representing the "from" stage we are interested in. For example, if we want to set the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 1.
+
+**Argument:** `aiToRelationshipRank`
+
+An integer representing the "to" stage we are interested in. For example, if we want to set the multiplier affecting progress from stage 1 to stage 2, then `aiFromRelationshipRank` would be set to 2.
+
+**Argument:** `aiMultiplier`
+
+A float number equal to the value that we wish to assign to the global multiplier in question.
+
+**Return value:** `Bool`
+
+True if the global multiplier has been changed to the value requested or (if the mod has not highest priority) the request has been registered successfully.
+
+False if there was an error, e.g. an invalid argument was passed or the mod wasn't registered with the relationship framework.
 
 ***
 
 #### <a name="GetRelationshipMulti"></a> GetRelationshipMulti() ####
 
-`Float Function GetRelationshipMulti(Actor akNPC, Int auiFromRelationshipRank, Int auiToRelationshipRank, Bool abIsGetGlobalIfNotFound = True)`
+`Float Function GetRelationshipMulti(Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Bool abIsGetGlobalIfNotFound = True)`
 
 ***
 
 #### <a name="SetRelationshipMulti"></a> SetRelationshipMulti() ####
 
-`Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int auiFromRelationshipRank, Int auiToRelationshipRank, Float aiMultiplier)`
+`Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float aiMultiplier)`
 
 ***
 
@@ -285,13 +323,13 @@ False if the removal was unsuccessful, e.g. the mod wasn't registered with the r
 
 #### <a name="ModRelationshipPoints"></a> ModRelationshipPoints() ####
 
-`Float Function ModRelationshipPoints(Actor akNPC, Float auiRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
+`Float Function ModRelationshipPoints(Actor akNPC, Float aiRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
 
 ***
 
 #### <a name="SetRelationshipPoints"></a> SetRelationshipPoints() ####
 
-`Bool Function SetRelationshipPoints(Actor akNPC, Float auiRelationshipPoints)`
+`Bool Function SetRelationshipPoints(Actor akNPC, Float aiRelationshipPoints)`
 
 ***
 
