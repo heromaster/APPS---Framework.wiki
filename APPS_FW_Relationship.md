@@ -91,6 +91,27 @@ An integer number corresponding to the priority of the mod. Higher number means 
 
 `Bool Function SetGlobalSyncMode(Quest akToken, Int aiSyncMode)`
 
+Attempts to set the global sync mode to the value defined by `aiSyncMode`. If the mod has highest priority, it will be set as reqested. Otherwise, it will be registered and will be set if and when the mod gets highest priority.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument:** `aiSyncMode`
+
+An integer number corresponding to the sync mode that the mod wants to set, as follows:
+
+		0 - disabled
+		1 - from vanilla to rs
+		2 - from rs to vanilla
+		3 - both ways
+		
+**Return value:** `Bool`
+
+True if the global sync mode has been changed to the value reqested or (if the mod has not highest priority) the request has been registered successfully.
+
+False if there was an error, e.g. an invalid sync mode was reqested or the mod wasn't registered with the relationship framework.
+
 ***
 
 #### <a name="RemoveGlobalSyncMode"></a> RemoveGlobalSyncMode() ####
