@@ -1,4 +1,4 @@
-To access the framework, create a quest and create a new script which subclasses APPS_ModRegFW_Functions and you are ready to go.
+To access the framework, create a quest and create a new script which subclasses APPS_FW_Registrar and you are ready to go.
 
 Example:
 
