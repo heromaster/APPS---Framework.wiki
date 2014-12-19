@@ -162,6 +162,16 @@ An integer corresponding to the `akNPC`'s sync mode, as follows:
 
 `Int Function GetSyncModeChanges(Actor akNPC)`
 
+Returns the total amount of changes that have been registered for `akNPC`'s sync mode. Each mod that requests a change to the actor's sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
+
+**Argument:** `akNPC`
+
+The actor that we want to know the sync mode for.
+
+**Return value:** `Int` 
+
+The number of changes that have been stored for `akNPC`'s sync mode.
+
 ***
 
 #### <a name="GetSyncModePriority"></a> GetSyncModePriority() ####
