@@ -18,29 +18,31 @@ Solution 2:
 ***
 ### Registration functions ###
 
-[Function RegisterMod()](#RegisterMod)
+[RegisterMod()](#RegisterMod)
 
-[Function RegisterInitQuest()](#RegisterInitQuest)
+[RegisterInitQuest()](#RegisterInitQuest)
 
-[Function RegisterUninstallQuest()](#RegisterUninstallQuest)
+[RegisterUninstallQuest()](#RegisterUninstallQuest)
 
-[Function RegisterForExceptionModule()](#RegisterForExceptionModule)
+[RegisterForExceptionModule()](#RegisterForExceptionModule)
 
-[Function RegisterForRelationshipModule()](#RegisterForRelationshipModule)
+[RegisterForRelationshipModule()](#RegisterForRelationshipModule)
 
 ### Exception module functions ###
 
-[Function SetInfoHandling()](#SetInfoHandling)
+[SetInfoHandling()](#SetInfoHandling)
 
-[Function SetWarningHandling()](#SetWarningHandling)
+[SetWarningHandling()](#SetWarningHandling)
 
-[Function SetErrorHandling()](#SetErrorHandling)
+[SetErrorHandling()](#SetErrorHandling)
 
 ***
 
 ## Function descriptions ##
 
-<a name="RegisterMod"></a>`Bool Function RegisterMod()`
+#### <a name="RegisterMod"> </a>RegisterMod() ####
+
+`Bool Function RegisterMod()`
 
 **Description:** Registers a mod to access advanced functions of the framework. The token is the quest form where this script is attached to. If you want to update the token, this function should be called again with a different Quest.
 
@@ -54,7 +56,9 @@ Returns False if no mod name is delivered (no quest name or ModName property set
 
 ***
 
-<a name="RegisterInitQuest"></a>`Bool Function RegisterInitQuest(Quest akInstallQuest = None, Int aiSetStage = 0)`
+#### <a name="RegisterInitQuest"></a>RegisterInitQuest() ####
+
+`Bool Function RegisterInitQuest(Quest akInstallQuest = None, Int aiSetStage = 0)`
 
 **Description:** Registers a quest to initialize your mod in a more safe and controlled way.
 
@@ -89,7 +93,9 @@ If your init quest has stages, then supplying a stage tells the framework which 
 
 ***
 
-<a name="RegisterUninstallQuest"></a>`Bool Function RegisterUninstallQuest(Quest akUninstallQuest = None, Int aiSetStage = 0)`
+#### <a name="RegisterUninstallQuest"></a>RegisterUninstallQuest() ####
+
+`Bool Function RegisterUninstallQuest(Quest akUninstallQuest = None, Int aiSetStage = 0)`
 
 **Description:** Registers a quest for uninstalling your mod.
 
@@ -126,7 +132,9 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
 
 ***
 
-<a name="RegisterForExceptionModule"></a>`Function RegisterForExceptionModule(String asLogName)`
+#### <a name="RegisterForExceptionModule"></a>RegisterForExceptionModule() ####
+
+`Function RegisterForExceptionModule(String asLogName)`
 
 **Description:** Registers your mod with the exception module. Although you can use the exception module without registering to it, it is recommended to do so if you want to provide your informations in your own log file. Without registering, your informations are stored in the APPS_Framework.log file by default.
 
@@ -145,7 +153,9 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 ***
 
-<a name="RegisterForRelationshipModule"></a>`Function RegisterForRelationshipModule()`
+#### <a name="RegisterForRelationshipModule"></a>RegisterForRelationshipModule() ####
+
+`Function RegisterForRelationshipModule()`
 
 **Description:** Registers your mod with the relationship part of the module. You can use the relationship module without registering to the framework. If you want to access the more advanced features of the relationship module you have to be registered.
 
@@ -190,7 +200,9 @@ Set this argument to False if you do not want to display informations to the scr
 
 ***
 
-<a name="SetWarningHandling"></a>`Function SetWarningHandling(Bool abLogWarnings = True, Bool abDisplayWarnings = True)`
+#### <a name="SetWarningHandling"></a>SetWarningHandling() ####
+
+`Function SetWarningHandling(Bool abLogWarnings = True, Bool abDisplayWarnings = True)`
 
 
 **Description:** Sets how information should be provided through the framework. This is the setup for the [Warn()](https://github.com/heromaster/APPS---Framework/wiki/Exception#Warn) function in the Exception script.
