@@ -4,7 +4,7 @@
 
 [GetGlobalSyncModeChanges()](#GetGlobalSyncModeChanges)
 
-[GetGlobalSyncModePos()](#GetGlobalSyncModePos)
+[GetGlobalSyncModePriority()](#GetGlobalSyncModePriority)
 
 [SetGlobalSyncMode()](#SetGlobalSyncMode)
 
@@ -14,7 +14,7 @@
 
 [GetSyncModeChanges()](#GetSyncModeChanges)
 
-[GetSyncModePos()](#GetSyncModePos)
+[GetSyncModePriority()](#GetSyncModePriority)
 
 [SetSyncMode()](#SetSyncMode)
 
@@ -71,11 +71,11 @@ The number of changes that have been stored for the global sync mode.
 
 ***
 
-#### <a name="GetGlobalSyncModePos"></a> GetGlobalSyncModePos() ####
+#### <a name="GetGlobalSyncModePriority"></a> GetGlobalSyncModePriority() ####
 
-`Int Function GetGlobalSyncModePos(Quest akToken)`
+`Int Function GetGlobalSyncModePriority(Quest akToken)`
 
-Returns the position of the mod in the priority ladder, i.e. the priority of the mod.
+Returns the mod's priority in setting the global sync mode. Normally, only the top-priority mod is allowed to modify the global sync mode.
 
 **Argument: `akToken`**
 
@@ -111,9 +111,9 @@ An integer number corresponding to the priority of the mod. Higher number means 
 
 ***
 
-#### <a name="GetSyncModePos"></a> GetSyncModePos() ####
+#### <a name="GetSyncModePriority"></a> GetSyncModePriority() ####
 
-`Int Function GetSyncModePos(Quest akToken, Actor akNPC)`
+`Int Function GetSyncModePriority(Quest akToken, Actor akNPC)`
 
 ***
 
