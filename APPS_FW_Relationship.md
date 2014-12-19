@@ -132,6 +132,30 @@ False if the removal was unsuccessful, e.g. the mod wasn't registered with the r
 
 `Int Function GetSyncMode(Actor akNPC, Bool abGetGlobalIfNotFound = True)`
 
+Returns the sync mode that has been set especially for the actor `akNPC`.
+
+**Argument:** `akNPC`
+
+The actor that we want to know the sync mode for.
+
+**Optional Argument:** `abGetGlobalIfNotFound`
+
+_Default value:_ True
+
+If `akNPC` has no special sync mode set, leaving `abGetGlobalIfNotFound` to True will make the function return the global sync mode, since `akNPC` will in fact use the global sync mode in this case.
+
+Conversely, if `abGetGlobalIfNotFound` is changed to False, the function will return -1.
+
+**Return value:** `Int`
+
+An integer corresponding to the `akNPC`'s sync mode, as follows:
+
+		-1 - not set
+		 0 - disabled
+		 1 - from vanilla to rs
+		 2 - from rs to vanilla
+		 3 - both ways
+
 ***
 
 #### <a name="GetSyncModeChanges"></a> GetSyncModeChanges() ####
