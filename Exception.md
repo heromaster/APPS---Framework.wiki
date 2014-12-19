@@ -1,33 +1,35 @@
-[Function Notify()](#Notify)
+[Notify()](#Notify)
 
-[Function Warn()](#Warn)
+[Warn()](#Warn)
 
-[Function Throw()](#Throw)
+[Throw()](#Throw)
 
 ***
 
-<a name="Notify"></a>`Function Notify(String asModName, String asMessage, Bool abDisplayOnScreen = True, Bool abAsNotification = True)`
+#### <a name="Notify"></a>Notify() ####
 
-**Description:** This function sends notification messages to the user.
+`Function Notify(String asModName, String asMessage, Bool abDisplayOnScreen = True, Bool abAsNotification = True)`
 
-**Argument: asModName**
+This function sends notification messages to the user.
+
+**Argument:** `asModName`
 
 The name of your mod you registered with the framework.
 
-**Argument: asMessage**
+**Argument:** `asMessage`
 
 The message you want to display to the user. The notifications are being logged if you have set it up via the [SetInfoHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetInfoHandling) function.
 
-**Optional argument: abDisplayOnScreen**
+**Optional argument:** `abDisplayOnScreen`
 
 _Default value:_ True
 
 If you do not want to let this message shown to the user you can set this argument to False. The notification will still be logged to file if you have set it up in the SetInfoHandling() function (Or the user has set it up in the MCM menu).
 
-_Note:_ If abDisplayInfos in the SetInfoHandling function is set to False this setting will be ignored.
+_Note:_ If `abDisplayInfos` in the SetInfoHandling function is set to False this setting will be ignored.
 Your notifications will be displayed in the upper left corner if this argument is set to True else it will be displayed as a MessageBox.
 
-**Optional argument: abAsNotification**
+**Optional argument:** `abAsNotification`
 
 _Default value:_ True
 
@@ -35,7 +37,7 @@ If this argument is True then this notification will be shown in the upper left 
 
 If it is set to False your notification will be displayed as a MessageBox instead where the user has to click the OK button to continue the game.
  
-_Note:_ If argument abDisplayOnScreen is set to False this argument will be ignored.
+_Note:_ If argument `abDisplayOnScreen` is set to False this argument will be ignored.
 
 **Example**
 
@@ -43,25 +45,27 @@ _Note:_ If argument abDisplayOnScreen is set to False this argument will be igno
 
 ***
 
-<a name="Warn"></a>`Function Warn(String asModName, String asMessage, String asReason = "", Bool abAsNotification = False)`
+#### <a name="Warn"></a>Warn() ####
 
-**Description:** This function sends warning messages to the user.
+`Function Warn(String asModName, String asMessage, String asReason = "", Bool abAsNotification = False)`
 
-**Argument: asModName**
+This function sends warning messages to the user.
+
+**Argument:** `asModName`
 
 The name of your mod you registered with the framework.
 
-**Argument: asMessage**
+**Argument:** `asMessage`
 
 The message you want to display to the user. The warnings are being logged if you have set it up via the [SetWarningHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetWarningHandling) function.
 
-**Optional argument: asReason**
+**Optional argument:** `asReason`
 
 _Default value:_ ""
 
 Optionally you can send a reason to be more specific about the warning you are sending.
 
-**Optional argument: abAsNotification**
+**Optional argument:** `abAsNotification`
 
 _Default value:_ False
 
@@ -69,7 +73,7 @@ If you set this argument to True the warning will be displayed as a notification
 
 Otherwise the message will be displayed as MessageBox where the user has to click OK to continue the game.
 
-_Note:_ If abDisplayWarnings in the SetWarningHandling function is set to False this setting will be ignored.
+_Note:_ If `abDisplayWarnings` in the SetWarningHandling() function is set to False this setting will be ignored.
 Your notifications will be displayed in the upper left corner if this argument is set to True else it will be displayed as a MessageBox.
 
 **Example**
@@ -78,19 +82,21 @@ Your notifications will be displayed in the upper left corner if this argument i
 
 ***
 
-<a name="Throw"></a>`Function Throw(String asModName, String asMessage, String asReason)`
+#### <a name="Throw"></a>Throw() ####
 
-**Description:** This function sends error messages to the user.
+`Function Throw(String asModName, String asMessage, String asReason)`
 
-**Argument: asModName**
+This function sends error messages to the user.
+
+**Argument:** `asModName`
 
 The name of your mod you registered with the framework.
 
-**Argument: asMessage**
+**Argument:** `asMessage`
 
 The message you want to display to the user. The errors are being logged if you have set it up via the [SetErrorHandling()](https://github.com/heromaster/APPS---Framework/wiki/APPS_FW_Registrar#SetErrorHandling) function.
 
-**Argument: asReason**
+**Argument:** `asReason`
 
 The reason what caused the error.
 
