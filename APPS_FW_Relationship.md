@@ -118,6 +118,14 @@ False if there was an error, e.g. an invalid sync mode was reqested or the mod w
 
 `Bool Function RemoveGlobalSyncMode(Quest akToken)`
 
+Removes the mod's request to change the global sync mode. This function will also remove the mod from the priority list for global sync mode. If the mod had highest priority, then the sync mode will be set to the value set by the new highest priority mod.
+
+**Return value:** `Bool`
+
+True if the mod's changes to the global sync mode were successfully removed.
+
+False if the removal was unsuccessful, e.g. the mod wasn't registered with the relationship framework or the mod hadn't requested any changes in the first place.
+
 ***
 
 #### <a name="GetSyncMode"></a> GetSyncMode() ####
