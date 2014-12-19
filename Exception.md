@@ -26,7 +26,7 @@ _Default value:_ True
 
 If you do not want to let this message shown to the user you can set this argument to False. The notification will still be logged to file if you have set it up in the SetInfoHandling() function (Or the user has set it up in the MCM menu).
 
-_Note:_ If `abDisplayInfos` in the SetInfoHandling function is set to False this setting will be ignored.
+_Note:_ If `abDisplayInfos` in the SetInfoHandling() function is set to False this setting will be ignored.
 Your notifications will be displayed in the upper left corner if this argument is set to True else it will be displayed as a MessageBox.
 
 **Optional argument:** `abAsNotification`
