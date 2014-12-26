@@ -14,4 +14,16 @@ True if the mod has been found.
 
 False if the mod has not been found.
 
+**Example:**
+
+    ScriptName MyMod Extends APPS_FW_Registrar
+
+    Event OnInit()
+        RegisterMod()
+
+        If(!IsModRegistered("AnotherMod"))
+            RegisterForRelationshipModule()
+        EndIf
+    EndEvent
+
 ***
