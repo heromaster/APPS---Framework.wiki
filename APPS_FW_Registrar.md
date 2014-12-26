@@ -252,7 +252,7 @@ Set this argument to False if you do not want to display warnings to the screen.
 
 **Example**
 
-    ScriptName MyMode Extends APPS_FW_Registrar
+    ScriptName MyMod Extends APPS_FW_Registrar
 
     Event OnInit()
         RegisterMod()
