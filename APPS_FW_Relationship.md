@@ -61,9 +61,10 @@ An integer corresponding to the global sync mode, as follows:
 
     APPS_FW_Relationship Property RS Auto
     Actor Property AmrenRef Auto
+    Quest Property MyToken Auto ;Quest property to the script which registered with the framework
 
     Function MyFunc()
-        If(RS.GetGlobalSyncMode() == 0)
+        If(RS.GetGlobalSyncMode() < 3)
             SetSyncMode(Amren, 3)
         EndIf
     EndFunction
@@ -80,7 +81,20 @@ Returns the total amount of changes that have been registered for the global syn
 
 The number of changes that have been stored for the global sync mode.
 
+**Example:**
+
+    APPS_FW_Relationship Property RS Auto
+    Actor Property AmrenRef Auto
+    Quest Property MyToken Auto ;Quest property to the script which registered with the framework
+
+    Function MyFunc()
+        If(RS.GetGlobalSyncModeChanges == 0)
+            SetGlobalSyncMode(Token, 3)
+        EndIf
+    EndFunction
+
 ***
+
 #### <a name="GetGlobalSyncModePriority"></a> GetGlobalSyncModePriority() ####
 
 `Int Function GetGlobalSyncModePriority(Quest akToken)`
