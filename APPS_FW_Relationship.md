@@ -57,18 +57,6 @@ An integer corresponding to the global sync mode, as follows:
 		2 - from rs to vanilla
 		3 - both ways
 
-***
-
-#### <a name="GetGlobalSyncModeChanges"></a> GetGlobalSyncModeChanges() ####
-
-`Int Function GetGlobalSyncModeChanges()`
-
-Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
-
-**Return value:** `Int` 
-
-The number of changes that have been stored for the global sync mode.
-
 **Example:**
 
     APPS_FW_Relationship Property RS Auto
@@ -82,6 +70,17 @@ The number of changes that have been stored for the global sync mode.
 
 ***
 
+#### <a name="GetGlobalSyncModeChanges"></a> GetGlobalSyncModeChanges() ####
+
+`Int Function GetGlobalSyncModeChanges()`
+
+Returns the total amount of changes that have been registered for the global sync mode. Each mod that requests a change to the global sync mode has its request stored as a "change". Only the mod with the highest priority will have its change activated.
+
+**Return value:** `Int` 
+
+The number of changes that have been stored for the global sync mode.
+
+***
 #### <a name="GetGlobalSyncModePriority"></a> GetGlobalSyncModePriority() ####
 
 `Int Function GetGlobalSyncModePriority(Quest akToken)`
