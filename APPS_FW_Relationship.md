@@ -69,6 +69,17 @@ Returns the total amount of changes that have been registered for the global syn
 
 The number of changes that have been stored for the global sync mode.
 
+**Example:**
+
+    APPS_FW_Relationship Property RS Auto
+    Actor Property AmrenRef Auto
+
+    Function MyFunc()
+        If(RS.GetGlobalSyncMode() == 0)
+            SetSyncMode(Amren, 3)
+        EndIf
+    EndFunction
+
 ***
 
 #### <a name="GetGlobalSyncModePriority"></a> GetGlobalSyncModePriority() ####
