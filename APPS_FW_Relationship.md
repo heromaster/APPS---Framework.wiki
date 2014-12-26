@@ -65,7 +65,7 @@ An integer corresponding to the global sync mode, as follows:
 
     Function MyFunc()
         If(RS.GetGlobalSyncMode() < 3)
-            SetSyncMode(Amren, 3)
+            SetSyncMode(MyToken, Amren, 3)
         EndIf
     EndFunction
 
@@ -89,7 +89,7 @@ The number of changes that have been stored for the global sync mode.
 
     Function MyFunc()
         If(RS.GetGlobalSyncModeChanges == 0)
-            SetGlobalSyncMode(Token, 3)
+            SetGlobalSyncMode(MyToken, 3)
         EndIf
     EndFunction
 
