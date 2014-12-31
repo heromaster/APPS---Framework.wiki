@@ -24,17 +24,17 @@
 
 [SetGlobalRelationshipMulti()](#SetGlobalRelationshipMulti)
 
-[RemoveGlobalRelationshipMulti()]
+RemoveGlobalRelationshipMulti()
 
-[RemoveGlobalRelationshipMultis()]
+RemoveGlobalRelationshipMultis()
 
 [GetRelationshipMulti()](#GetRelationshipMulti)
 
 [SetRelationshipMulti()](#SetRelationshipMulti)
 
-[RemoveRelationshipMulti()]
+RemoveRelationshipMulti()
 
-[RemoveRelationshipMultis()]
+RemoveRelationshipMultis()
 
 [GetRelationshipPoints()](#GetRelationshipPoints)
 
