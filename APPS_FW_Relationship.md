@@ -4,7 +4,7 @@
 
 [GetGlobalSyncModeChanges()](#GetGlobalSyncModeChanges)
 
-[GetGlobalSyncModePriority()](#GetGlobalSyncModePriority)
+[GetGlobalSyncModePriority()](#GetGlovalSyncModePriority)
 
 [SetGlobalSyncMode()](#SetGlobalSyncMode)
 
@@ -22,21 +22,61 @@
 
 [GetGlobalRelationshipMulti()](#GetGlobalRelationshipMulti)
 
+[GetGlobalRelationshipMultiPriority()](#GetGlobalRelationshipMultiPriority)
+
 [SetGlobalRelationshipMulti()](#SetGlobalRelationshipMulti)
 
-RemoveGlobalRelationshipMulti()
+[SetGlobalRelationshipMultis()](#SetGlobalRelationshipMultis)
 
-RemoveGlobalRelationshipMultis()
+[RemoveGlobalRelationshipMulti()](#RemoveGlobalRelationshipMulti)
+
+[RemoveGlobalRelationshipMultis()](#RemoveGlobalRelationshipMultis)
 
 [GetRelationshipMulti()](#GetRelationshipMulti)
 
+[GetRelationshipMultiPriority()](#GetRelationshipMultiPriority)
+
 [SetRelationshipMulti()](#SetRelationshipMulti)
 
-RemoveRelationshipMulti()
+[SetRelationshipMultis()](#SetRelationshipMultis)
 
-RemoveRelationshipMultis()
+[RemoveRelationshipMulti()](#RemoveRelationshipMulti)
+
+[RemoveRelationshipMultis()](#RemoveRelationshipMultis)
+
+[CreatePrivateGroup()](#CreatePrivateGroup)
+
+[CreatePublicGroup()](#CreatePublicGroup)
+
+[DeletePrivateGroup()](#DeletePrivateGroup)
+
+[DeletePublicGroup()](#DeletePublicGroup)
+
+[IsPublicGroupCreated()](#IsPublicGroupCreated)
+
+[AddToPrivateGroup()](#AddToPrivateGroup)
+
+[AddToPublicGroup()](#AddToPublicGroup)
+
+[RemoveFromPrivateGroup()](#RemoveFromPrivateGroup)
+
+[RemoveFromPublicGroup()](#RemoveFromPublicGroup)
+
+GetPrivateGroupMembers()
+
+GetPublicGroupMembers()
+
+[ModPrivateGroupRS()](#ModPrivateGroupRS)
+
+[ModPublicGroupRS()](#ModPublicGroupRS)
+
+[LinkPrivateGroupWithGV()](#LinkPrivateGroupWithGV)
+
+[LinkPublicGroupWithGV()](#LinkPublicGroupWithGV)
 
 [GetRelationshipPoints()](#GetRelationshipPoints)
+
+[WouldGiveRP()](#WouldGiveRP)
 
 [ModRelationshipPoints()](#ModRelationshipPoints)
 
