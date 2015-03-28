@@ -345,6 +345,22 @@ A float number equal to the value of the multiplier.
 
 ***
 
+#### <a name="GetGlobalRelationshipMultiPriority"></a> GetGlobalRelationshipMultiPriority() ####
+
+`Int Function GetRelationshipMultiPriority(Quest akToken)`
+
+Returns the mod's priority in setting the relationship multiplier for the specified actor.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Return value:** `Int`
+
+An integer number corresponding to the priority of the mod. Higher number means higher priority.
+
+***
+
 #### <a name="SetGlobalRelationshipMulti"></a> SetGlobalRelationshipMulti() ####
 
 `Bool Function SetGlobalRelationshipMulti(Quest akToken, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float auiMultiplier)`
