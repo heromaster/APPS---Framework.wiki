@@ -2,7 +2,7 @@
 
 `APPS_FW_Registrar Function GetBaseAPI()`
 
-With this call you can get the base API of the registrar script. This function is useful if you need the API on scripts or script fragments which are not extending a Quest Form (In a ReferenceAlias script for example).
+With this function call you can get the base API of the registrar script. This function is useful if you need the API on scripts or script fragments which are not extending a Quest Form (In a ReferenceAlias script for example).
 
 You also could use this call to check if the APPS - Framework is installed, but be aware that checking it this way it will throw a warning in the Papyrus.log.
 
