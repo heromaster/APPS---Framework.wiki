@@ -4,7 +4,7 @@
 
 [GetGlobalSyncModeChanges()](#GetGlobalSyncModeChanges)
 
-[GetGlobalSyncModePriority()](#GetGlovalSyncModePriority)
+[GetGlobalSyncModePriority()](#GetGlobalSyncModePriority)
 
 [SetGlobalSyncMode()](#SetGlobalSyncMode)
 
