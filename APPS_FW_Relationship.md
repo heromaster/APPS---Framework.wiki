@@ -409,6 +409,26 @@ If unsuccessful, will return -1.
 
 ***
 
+#### <a name="GetRelationshipMultiPriority"></a> GetRelationshipMultiPriority() ####
+
+`Int Function GetRelationshipMultiPriority(Quest akToken, Actor akNPC)`
+
+Returns the mod's priority in setting the relationship multiplier for the specified actor.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship module using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose relationship multiplier we want to know the priority for.
+
+**Return value:** `Int`
+
+An integer number corresponding to the priority of the mod. Higher number means higher priority.
+
+***
+
 #### <a name="SetRelationshipMulti"></a> SetRelationshipMulti() ####
 
 `Bool Function SetRelationshipMulti(Quest akToken, Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Float auiMultiplier)`
