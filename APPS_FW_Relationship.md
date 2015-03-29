@@ -768,6 +768,252 @@ The amount of RP which would be given.
 
 ***
 
+#### <a name="CreatePrivateGroup"></a> CreatePrivateGroup() ####
+
+`Bool Function CreatePrivateGroup(Quest akToken, String asGroupName)`
+
+Creates a private group which is only accessible by the mod who created it. A group represents a collection of actors where the same amount of RP will be given to every member of the group.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `asGroupName`
+
+The name of the group which should be created.
+
+**Return Value:** `Bool`
+
+Returns True if the group was created.
+
+Returns False if the mod was not registered or the group already exists.
+
+#### <a name="CreatePublicGroup"></a> CreatePublicGroup() ####
+
+`Bool Function CreatePublicGroup(String asGroupName)`
+
+Creates a public group which is accessible by every mod which is using the framework. A group represents a collection of actors where the same amount of RP will be given to every member of the group.
+
+**Argument:** `asGroupName`
+
+The name of the group which should be created.
+
+**Return Value:** `Bool`
+
+Returns True if the group was created.
+
+Returns False if the group already exists.
+
+***
+
+#### <a name="DeletePrivateGroup"></a> DeletePrivateGroup() ####
+
+`Bool Function DeletePrivateGroup(Quest akToken, String asGroupName)`
+
+Deletes a private group. All actors will also be removed from this group.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `asGroupName`
+
+The name of the group which should be deleted.
+
+**Return Value:** `Bool`
+
+Returns True if the group was deleted successfully.
+
+Returns False if the mod was not registered or the group did not exist.
+
+***
+
+#### <a name="DeletePublicGroup"></a> DeletePublicGroup() ####
+
+`Bool Function DeletePublicGroup(String asGroupName)`
+
+Deletes a public group. All actors will also be removed from this group.  Take note that other mods might rely on this group so use this function carefully.
+
+**Argument:** `asGroupName`
+
+The name of the group which should be deleted.
+
+**Return Value:** `Bool`
+
+Returns True if the group was deleted successfully.
+
+Returns False if the group did not exist.
+
+***
+
+#### <a name="IsPublicGroupCreated"></a> IsPublicGroupCreated() ####
+
+`Bool Function IsPublicGroupCreated(String asGroupName)`
+
+Checks if a group does already exist.
+
+**Argument:** `asGroupName`
+
+The name of the group which should be checked for.
+
+**Return Value:** `Bool`
+
+Returns True if the group exists.
+
+Returns False if the group does not exist.
+
+***
+
+#### <a name="AddToPrivateGroup"></a> AddToPrivateGroup() ####
+
+`Bool Function AddToPrivateGroup(Quest akToken, String asGroupName, Actor akNPC)`
+
+Adds an actor to the specified private group.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `asGroupName`
+
+The name of the group where the actor should be added. An actor can be in multiple groups but can only appear once in a given group.
+
+**Argument:** `akNPC`
+
+The actor we want to add to the group. Only unique actors can be added.
+
+**Return Value:** `Bool`
+
+Returns True if the actor was added to the group.
+
+Returns False if the mod was not registered, the group does not exist or the actor already exists in this group.
+
+***
+
+#### <a name="AddToPublicGroup"></a> AddToPublicGroup() ####
+
+`Bool Function AddToPublicGroup(String asGroupName, Actor akNPC)`
+
+Adds an actor to the specified public group.
+
+**Argument:** `asGroupName`
+
+The name of the group where the actor should be added. An actor can be in multiple groups but can only appear once in a given group.
+
+**Argument:** `akNPC`
+
+The actor we want to add to the group. Only unique actors can be added.
+
+**Return Value:** `Bool`
+
+Returns True if the actor was added to the group.
+
+Returns False if the group does not exist or the actor already exists in this group.
+
+***
+
+#### <a name="RemoveFromPrivateGroup"></a> RemoveFromPrivateGroup() ####
+
+`Bool Function RemoveFromPrivateGroup(Quest akToken, String asGroupName, Actor akNPC)`
+
+Removes an actor from the specified private group.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `asGroupName`
+
+The name of the group where the actor should be removed from.
+
+**Argument:** `akNPC`
+
+The actor we want to remove from the group.
+
+**Return Value:** `Bool`
+
+Returns True if the actor was removed from the group.
+
+Returns False if the mod was not registered, the group does not exist or the actor did not exist in this group.
+
+***
+
+#### <a name="RemoveFromPublicGroup"></a> RemoveFromPublicGroup() ####
+
+`Bool Function RemoveFromPublicGroup(String asGroupName, Actor akNPC)`
+
+Removes an actor from the specified public group.
+
+**Argument:** `asGroupName`
+
+The name of the group where the actor should be removed from.
+
+**Argument:** `akNPC`
+
+The actor we want to remove from the group.
+
+**Return Value:** `Bool`
+
+Returns True if the actor was removed from the group.
+
+Returns False if the group does not exist or the actor did not exist in this group.
+
+***
+
+#### <a name="LinkPrivateGroupWithGV"></a> LinkPrivateGroupWithGV() ####
+
+`Bool Function LinkPrivateGroupWithGV(Quest akToken, String asGroupName, GlobalVariable akGlobalVar, Int auiReturnType = 1)`
+
+Links a global variable to the private group. The global variable can then be used e.g. in Condition Functions. Whenever the collective RP of the group changes, the GlobalVariable will also get updated to reflect this.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `asGroupName`
+
+The name of the group that the global variable should be linked to.
+
+**Argument:** `akGlobalVar`
+
+The GlobalVariable that should be linked to to the group.
+
+**Argument:** `auiReturnType`
+
+The return can be 1, 2 or 3.
+
+1 = updates the GlobalVariable with the highest RP an actor has in this group.
+2 = updates the GlobalVariable with the lowest RP an actor has in this group.
+3 = updates the GlobalVariable with the average RP of all actors in this group.
+
+**Return Value:** `Bool`
+
+Returns True if the actor was removed from the group.
+
+Returns False if the group does not exist or the actor did not exist in this group.
+
+***
+
+#### <a name="LinkPublicGroupWithGV"></a> LinkPublicGroupWithGV() ####
+
+`Bool Function LinkPublicGroupWithGV(String asGroupName, GlobalVariable akGlobalVar, Int auiReturnType = 1)`
+
+#### <a name="ModPrivateGroupRP"></a> ModPrivateGroupRP() ####
+
+`Bool Function ModPrivateGroupRP(Quest akToken, String asGroupName, Float afRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+***
+
+#### <a name="ModPublicGroupRP"></a> ModPublicGroupRP() ####
+
+`Bool Function ModPublicGroupRP(String asGroupName, Float afRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
+
+***
+
 #### <a name="ModRelationshipPoints"></a> ModRelationshipPoints() ####
 
 `Float Function ModRelationshipPoints(Actor akNPC, Float aiRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
