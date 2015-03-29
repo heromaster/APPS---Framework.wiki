@@ -405,7 +405,7 @@ The quest object that registered with the relationship framework using RegisterF
 
 A float array which must contain exactly 20 elements. Each element represent a stage to stage multiplier as following:
 
-_Array[0] => Stage 0 to Stage 1_  
+<sub>_Array[0] => Stage 0 to Stage 1_  
 _Array[1] => Stage 1 to Stage 2_  
 _Array[2] => Stage 2 to Stage 3_  
 _Array[3] => Stage 3 to Stage 4_  
@@ -424,7 +424,7 @@ _Array[15] => Stage -5 to Stage -4_
 _Array[16] => Stage -4 to Stage -3_  
 _Array[17] => Stage -3 to Stage -2_  
 _Array[18] => Stage -2 to Stage -1_  
-_Array[19] => Stage -1 to Stage 0_  
+_Array[19] => Stage -1 to Stage 0_  </sub>
 
 *_Note:_* If you don't want to change the multipliers for certain stages, just leave them to 0.0. The framework recognizes 0.0 values as an indication to keep the original value (either the default value or the value that was set by the higher-ranking mod).
 
