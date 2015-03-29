@@ -757,11 +757,13 @@ The amount of RP which would be given.
 
 **Example**
 
-    If(RS.WouldGiveRP(akSpeaker, 25.0 + RS.GetRelationshipPoints(akSpeaker)) >= 150)
-                RS.SetRelationshipPoints(akSpeaker, 150)
-            Else
-                RS.ModRelationshipPoints(akSpeaker, 25.0))
-            EndIf
+    If(RS.GetRelationshipPoints(akSpeaker) < 150)
+        If(RS.WouldGiveRP(akSpeaker, 25.0 + RS.GetRelationshipPoints(akSpeaker)) >= 150)
+                    RS.SetRelationshipPoints(akSpeaker, )
+                Else
+                    RS.ModRelationshipPoints(akSpeaker, 25.0))
+                EndIf
+        EndIf
     EndIf
 
 ***
