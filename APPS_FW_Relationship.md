@@ -655,6 +655,70 @@ False if there was an error, e.g. an invalid argument was passed or the mod wasn
 
 ***
 
+#### <a name="RemoveRelationshipMulti"></a> RemoveRelationshipMulti() ####
+
+`Bool Function RemoveRelationshipMulti(Quest akToken, Actor akNPC, Int aiFromRelationshipRank, Int aiToRelationshipRank, Bool abVerbose = True)`
+
+Attempts to remove the actor's relationship multiplier from the given stage `aiFromRelationshipRank` to stage `aiToRelationshipRank`.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose relationship multiplier we want to remove.
+
+**Argument:** `aiFromRelationshipRank`
+
+An integer representing the "from" stage we are interested in. For example, if we want to remove the multiplier affecting progress from stage 1 to stage 2, then aiFromRelationshipRank would be set to 1.
+
+**Argument:** `aiToRelationshipRank`
+
+An integer representing the "to" stage we are interested in. For example, if we want to remove the multiplier affecting progress from stage 1 to stage 2, then aiToRelationshipRank would be set to 2.
+
+**Optional Argument:** `abVerbose`
+
+Usually you don't want to set this argument to False because that would skip logging information.
+
+_Default value:_ True
+
+**Return value:** `Bool``
+
+True if the multiplier on the actor was removed successfully.
+
+False if there was an error, e.g. the multiplier didn't exist or invalid arguments for `aiToRelationshipRank` or `aiFromRelationshipRank` passed
+
+**Example**
+
+`RS.RemoveGlobalRelationshipMulti(Token, MikaelRef, 1, 2)`
+
+***
+
+#### <a name="RemoveRelationshipMultis"></a> RemoveRelationshipMultis() ####
+
+`Bool Function RemoveRelationshipMultis(Quest akToken, Actor akNPC)`
+
+Attempts to remove the actor's relationship multipliers which were changed by your mod.
+
+**Argument:** `akToken`
+
+The quest object that registered with the relationship framework using RegisterForRelationshipModule().
+
+**Argument:** `akNPC`
+
+The actor whose relationship multipliers we want to remove.
+
+**Return value:** `Float``
+
+Returns a float array containing all of the values that had been changed on the actor by your mod.
+
+**Example**
+
+`Float[] MyReturnArray = RS.RemoveGlobalRelationshipMultis(Token, MikaelRef)`
+
+***
+
 #### <a name="GetRelationshipPoints"></a> GetRelationshipPoints() ####
 
 `Float Function GetRelationshipPoints(Actor akNPC)`
