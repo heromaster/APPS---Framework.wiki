@@ -737,6 +737,35 @@ If unsuccessful, will return -500.0.
 
 ***
 
+#### <a name="WouldGiveRP"></a> WouldGiveRP() ####
+
+`WouldGiveRP(Actor akNPC, Float afRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
+
+This function is given an amount `afRelationshipPints` of RP and it returns the actual amount of RP the actor would end up receiving after factoring in all affecting parameters (e.g. multipliers).
+
+**Argument:** `akNPC`
+
+The actor that we want to test.
+
+**Optional argument:** `abIsSurplusCarryingOver`
+Should the surplus carried over or not.
+
+_Default value:_ True
+**Return value:** `Float``
+
+The amount of RP which would be given.
+
+**Example**
+
+    If(RS.WouldGiveRP(akSpeaker, 25.0 + RS.GetRelationshipPoints(akSpeaker)) >= 150)
+                RS.SetRelationshipPoints(akSpeaker, 150)
+            Else
+                RS.ModRelationshipPoints(akSpeaker, 25.0))
+            EndIf
+    EndIf
+
+***
+
 #### <a name="ModRelationshipPoints"></a> ModRelationshipPoints() ####
 
 `Float Function ModRelationshipPoints(Actor akNPC, Float aiRelationshipPoints, Bool abIsSurplusCarryingOver = True)`
