@@ -497,28 +497,28 @@ The actor whose relationship multiplier we want to set.
 
 A float array which must contain exactly 20 elements. Each element represent a stage to stage multiplier as following:
 
-_Array[0] => Rank 0 to Rank 1_
-_Array[1] => Rank 1 to Rank 2_
-_Array[2] => Rank 2 to Rank 3_
-_Array[3] => Rank 3 to Rank 4_
-_Array[4] => Rank 4 to Rank 5_
-_Array[5] => Rank 5 to Rank 4_
-_Array[6] => Rank 4 to Rank 3_
-_Array[7] => Rank 3 to Rank 2_
-_Array[8] => Rank 2 to Rank 1_
-_Array[9] => Rank 1 to Rank 0_
-_Array[10] => Rank 0 to Rank -1_
-_Array[11] => Rank -1 to Rank -2_
-_Array[12] => Rank -2 to Rank -3_
-_Array[13] => Rank -3 to Rank -4_
-_Array[14] => Rank -4 to Rank -5_
-_Array[15] => Rank -5 to Rank -4_
-_Array[16] => Rank -4 to Rank -3_
-_Array[17] => Rank -3 to Rank -2_
-_Array[18] => Rank -2 to Rank -1_
-_Array[19] => Rank -1 to Rank 0_
+_Array[0] => Rank 0 to Rank 1_  
+_Array[1] => Rank 1 to Rank 2_  
+_Array[2] => Rank 2 to Rank 3_  
+_Array[3] => Rank 3 to Rank 4_  
+_Array[4] => Rank 4 to Rank 5_  
+_Array[5] => Rank 5 to Rank 4_  
+_Array[6] => Rank 4 to Rank 3_  
+_Array[7] => Rank 3 to Rank 2_  
+_Array[8] => Rank 2 to Rank 1_  
+_Array[9] => Rank 1 to Rank 0_  
+_Array[10] => Rank 0 to Rank -1_  
+_Array[11] => Rank -1 to Rank -2_  
+_Array[12] => Rank -2 to Rank -3_  
+_Array[13] => Rank -3 to Rank -4_  
+_Array[14] => Rank -4 to Rank -5_  
+_Array[15] => Rank -5 to Rank -4_  
+_Array[16] => Rank -4 to Rank -3_  
+_Array[17] => Rank -3 to Rank -2_  
+_Array[18] => Rank -2 to Rank -1_  
+_Array[19] => Rank -1 to Rank 0_  
 
-You can set elements in the array to 0.0 if you don't want to set all the values to yourself.
+You can set elements in the array to 0.0 if you don't want to set all the values to yourself. Those values will be replaced by the framework's default value and don't interfere with other mod settings.
 
 **Return value:** `Bool`
 
