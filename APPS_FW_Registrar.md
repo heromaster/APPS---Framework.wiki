@@ -78,6 +78,7 @@ If your init quest has stages, then supplying a stage tells the framework which 
 
 **Example**
 
+```papyrus
     ScriptName MyMod Extends APPS_FW_Registrar
     Quest Property MyInitQuest Auto
 
@@ -90,6 +91,7 @@ If your init quest has stages, then supplying a stage tells the framework which 
         RegisterMod()
         RegisterInitQuest(MyInitQuest)
     EndEvent
+```
 
 ***
 
@@ -115,6 +117,7 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
 
 **Example**
 
+```papyrus
     ScriptName MyMod Extends APPS_FW_Registrar
     Quest Property MyInitQuest Auto
     Quest Property MyUninstallQuest Auto
@@ -129,6 +132,7 @@ If your uninstall quest has stages, then supplying a stage tells the framework w
         RegisterInitQuest(MyInitQuest)
         RegisterUninstallQuest(MyUninstallQuest)
     EndEvent
+```
 
 ***
 
@@ -144,12 +148,14 @@ Provide a log name for your mod. The log name may only contain letters, numbers 
 
 **Example**
 
+```papyrus
     ScriptName MyMod Extends APPS_FW_Registrar
 
     Event OnInit()
         RegisterMod()
         RegisterForExceptionModule("MyMod_Log")
     EndEvent
+```
 
 ***
 
@@ -161,12 +167,14 @@ Registers your mod with the relationship part of the module. You can use the rel
 
 **Example**
 
+```papyrus
     ScriptName MyMod Extends APPS_FW_Registrar
 
     Event OnInit()
         RegisterMod()
         RegisterForRelationshipModule()
     EndEvent
+```
 
 ***
 
@@ -190,6 +198,7 @@ Set this argument to False if you do not want to display informations to the scr
 
 **Example**
 
+```papyrus
     ScriptName MyMode Extends APPS_FW_Registrar
 
     Event OnInit()
@@ -197,6 +206,7 @@ Set this argument to False if you do not want to display informations to the scr
         RegisterForExceptionModule()
         SetInfoHandling(True, False)
     EndEvent
+```
 
 ***
 
