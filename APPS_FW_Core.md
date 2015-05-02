@@ -12,19 +12,21 @@ Returns the Quest Form of the Registrar API.
 
 **Example:**
 
-    ScriptName MyAlias Extends ReferenceAlias
+```papyrus
+ScriptName MyAlias Extends ReferenceAlias
 
-    Event OnInit()
-        If(GetOwningQuest().IsRunning)
-            APPS_FW_Registrar Registrar = APPS_FW_Core.GetBaseAPI()
+Event OnInit()
+    If(GetOwningQuest().IsRunning)
+        APPS_FW_Registrar Registrar = APPS_FW_Core.GetBaseAPI()
 
-            If(Registrar)
-                If(Registrar.IsModRegistered("MyMod"))
-                    ;Do your stuff
-                EndIf
+        If(Registrar)
+            If(Registrar.IsModRegistered("MyMod"))
+                ;Do your stuff
             EndIf
         EndIf
-     EndEvent
+    EndIf
+EndEvent
+```
 
 ***
 
@@ -46,14 +48,16 @@ False if the mod has not been found.
 
 **Example:**
 
-    ScriptName MyMod Extends APPS_FW_Registrar
+```papyrus
+ScriptName MyMod Extends APPS_FW_Registrar
 
-    Function Fragment_0()
-        RegisterMod()
+Function Fragment_0()
+    RegisterMod()
 
-        If(!IsModRegistered("AnotherMod"))
-            RegisterForRelationshipModule()
-        EndIf
-    EndFunction
+    If(!IsModRegistered("AnotherMod"))
+        RegisterForRelationshipModule()
+    EndIf
+EndFunction
+```
 
 ***
