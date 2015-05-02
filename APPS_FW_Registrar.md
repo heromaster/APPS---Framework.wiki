@@ -232,6 +232,7 @@ Set this argument to False if you do not want to display warnings to the screen.
 
 **Example**
 
+```papyrus
     ScriptName MyMode Extends APPS_FW_Registrar
 
     Event OnInit()
@@ -239,7 +240,7 @@ Set this argument to False if you do not want to display warnings to the screen.
         RegisterForExceptionModule()
         SetWarningHandling(True, False)
     EndEvent
-
+```
 ***
 
 <a name="SetErrorHandling"></a>`Function SetErrorHandling(Bool abLogErrors = True, Bool abDisplayErrors = True)`
@@ -262,6 +263,7 @@ Set this argument to False if you do not want to display warnings to the screen.
 
 **Example**
 
+```papyrus
     ScriptName MyMod Extends APPS_FW_Registrar
 
     Event OnInit()
@@ -269,5 +271,6 @@ Set this argument to False if you do not want to display warnings to the screen.
         RegisterForExceptionModule()
         SetErrorHandling(True, False)
     EndEvent
+```
 
 ***
