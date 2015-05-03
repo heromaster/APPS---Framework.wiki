@@ -107,6 +107,7 @@ An integer corresponding to the global sync mode, as follows:
 
 **Example:**
 
+```papyrus
     APPS_FW_Relationship Property RS Auto
     Actor Property AmrenRef Auto
     Quest Property MyToken Auto ;Quest property to the script which registered with the framework
@@ -116,6 +117,7 @@ An integer corresponding to the global sync mode, as follows:
             SetSyncMode(MyToken, Amren, 3)
         EndIf
     EndFunction
+```
 
 ***
 
@@ -131,6 +133,7 @@ The number of changes that have been stored for the global sync mode.
 
 **Example:**
 
+```papyrus
     APPS_FW_Relationship Property RS Auto
     Actor Property AmrenRef Auto
     Quest Property MyToken Auto ;Quest property to the script which registered with the framework
@@ -140,6 +143,7 @@ The number of changes that have been stored for the global sync mode.
             SetGlobalSyncMode(MyToken, 3)
         EndIf
     EndFunction
+```
 
 ***
 
@@ -436,6 +440,7 @@ False if there was an error, e.g. an invalid argument inside the float array was
 
 **Example**
 
+```papyrus
     Float[] MyMultipliers = New Float[20]
     
     MyMultipliers[5] = 0.666 ;Stage 5 to stage 4
@@ -446,6 +451,7 @@ False if there was an error, e.g. an invalid argument inside the float array was
     ;All the other values are initialized to 0.0 so you don't need to set them explictly.
     
     RS.SetRelationshipMultis(Self, MyMultipliers)
+```
 
 ***
 
@@ -481,7 +487,9 @@ False if there was an error, e.g. the multiplier didn't exist or invalid argumen
 
 **Example**
 
-`RS.RemoveGlobalRelationshipMulti(Token, 1, 2)`
+```papyrus
+RS.RemoveGlobalRelationshipMulti(Token, 1, 2)
+```
 
 ***
 
@@ -501,7 +509,9 @@ Returns a float array containing all of the values that had been changed by your
 
 **Example**
 
-`Float[] MyReturnArray = RS.RemoveGlobalRelationshipMultis(Token)`
+```papyrus
+Float[] MyReturnArray = RS.RemoveGlobalRelationshipMultis(Token)
+```
 
 ***
 
@@ -642,6 +652,7 @@ False if there was an error, e.g. an invalid argument was passed or the mod wasn
 
 **Example**
 
+```papyrus
     Float[] MyMultipliers = New Float[20]
     
     MyMultipliers[5] = 0.666 ;Stage 5 to stage 4
@@ -652,6 +663,7 @@ False if there was an error, e.g. an invalid argument was passed or the mod wasn
     ;All the other values are initialized to 0.0 so you don't need to set them explictly.
     
     RS.SetRelationshipMultis(Self, BalgruufRef, MyMultipliers)
+```
 
 ***
 
